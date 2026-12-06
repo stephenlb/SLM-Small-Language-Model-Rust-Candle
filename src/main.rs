@@ -2,6 +2,7 @@
 /// Generative AI (GenAI)
 /// Generative AI (GenAI)
 /// SLM Small Language Model
+/// DSAI Damn Small AI
 /// Char level model
 /// N-gram model predicst the next letter
 /// Rust Programming Language
@@ -29,7 +30,8 @@ const EMBEDDING: usize = 20;
 fn training_data() -> String {
     "functional programming is just so very simple \
     and straightforward, I've just been using it to \
-    write music".to_string()
+    write music \
+    Quick overview of what you are doing".to_string()
 }
 
 //"muthuvels" -> [1,3,5,7,3,2,6,7]
@@ -37,6 +39,7 @@ struct Tokenizer {
     encoder: HashMap<char, usize>, // <- Enocder
     decoder: Vec<char>,            // <- Decoder
     device: Device,
+    length: usize,
 }
 
 impl Tokenizer {
@@ -48,23 +51,30 @@ impl Tokenizer {
         chars.sort();
         chars.dedup();
 
+        let length = chars.len();
+
         for (index, letter) in chars.iter().enumerate() {
             encoder.insert(*letter, index);
             decoder.push(*letter);
-            println!("{index}:{letter}");
+            //println!("{index}:{letter}");
         }
 
         Tokenizer {
             encoder,
             decoder,
             device,
+            length,
         }
     }
 
+    fn len(&self) -> usize {
+        self.length
+    }
+
     fn encode(&self, input: &str) -> Result<Tensor> {
-        let tokens: Vec<f32> = input.chars().map(|c| self.encoder.get(&c).copied().unwrap_or(0) as f32).collect();
+        let tokens: Vec<u32> = input.chars().map(|c| self.encoder.get(&c).copied().unwrap_or(0) as u32).collect();
         let length = tokens.len();
-        let tensor = Tensor::from_vec(tokens, (length,), &self.device)?;
+        let tensor = Tensor::from_vec(tokens, (1, length), &self.device)?;
 
         Ok(tensor)
     }
@@ -101,10 +111,16 @@ impl Model {
         // activation
         // linear
         // activaiont
+        //const CONTEXT: usize = 5;
+        //const EMBEDDING: usize = 20;
         // linear
+        // METAL - MPS - Mac
         let model: Sequential = seq()
-            .add(embedding( 10, 10, varbuilder.pp("embedding"))?)
-            .add(linear(10,10, varbuilder.pp("linaklsdjflkasd"))?);
+            .add(embedding( tokenizer.len(), EMBEDDING, varbuilder.pp("embedding"))?)
+            .add_fn(|p| p.flatten_from(1))
+            .add(linear(CONTEXT * EMBEDDING, 64, varbuilder.pp("linear1"))?)
+            .add_fn(|p| p.tanh())
+            .add(linear(64, tokenizer.len(), varbuilder.pp("linear2"))?);
 
         Ok(Self {
             model,
@@ -112,8 +128,20 @@ impl Model {
             learning_rate,
         })
     }
-}
 
+    fn train() {
+        //let mut optimizer = AdamW::new_lr(varmap.all_vars(), learning_rate)?;
+    }
+
+    fn forward(&self, data: &str) -> Result<()>{
+        let tokens = self.tokenizer.encode(data)?;
+        println!("{:?}", tokens);
+        let output = self.model.forward(&tokens)?;
+        println!("{}", output);
+
+        Ok(())
+    }
+}
 //fn tokenize(data: &str) -> 
 
 fn main() -> Result<()> {
@@ -127,13 +155,14 @@ fn main() -> Result<()> {
     //let tokens = tokenizer.encode("Hello Chat!!!  Selvakani")?;
 
     let model = Model::init(&data, device)?;
+    let out = model.forward("Quick");
 
     //let model = Model {
         
     //};
     //println!("{tokens}");
-    println!("Create Model");
-    println!("Train Model");
-    println!("Test Model");
+    //println!("Create Model");
+    //println!("Train Model");
+    //println!("Test Model");
     Ok(())
 }

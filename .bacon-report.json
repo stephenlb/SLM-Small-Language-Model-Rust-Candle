@@ -33,7 +33,7 @@
             },
             {
               "csi": "\u001b[1m",
-              "raw": ": unused imports: `Embedding`, `Linear`, and `Module`"
+              "raw": ": unused imports: `Embedding` and `Linear`"
             }
           ]
         }
@@ -55,7 +55,7 @@
             },
             {
               "csi": "",
-              "raw": "src/main.rs:12:35"
+              "raw": "src/main.rs:13:43"
             }
           ]
         }
@@ -87,7 +87,7 @@
           "strings": [
             {
               "csi": "\u001b[1m\u001b[94m",
-              "raw": "12"
+              "raw": "13"
             },
             {
               "csi": "",
@@ -121,15 +121,7 @@
             },
             {
               "csi": "",
-              "raw": "                                   "
-            },
-            {
-              "csi": "\u001b[1m\u001b[33m",
-              "raw": "^^^^^^"
-            },
-            {
-              "csi": "",
-              "raw": "  "
+              "raw": "                                           "
             },
             {
               "csi": "\u001b[1m\u001b[33m",
@@ -234,7 +226,7 @@
             },
             {
               "csi": "",
-              "raw": "src/main.rs:13:41"
+              "raw": "src/main.rs:14:41"
             }
           ]
         }
@@ -266,7 +258,7 @@
           "strings": [
             {
               "csi": "\u001b[1m\u001b[94m",
-              "raw": "13"
+              "raw": "14"
             },
             {
               "csi": "",
@@ -353,7 +345,7 @@
             },
             {
               "csi": "",
-              "raw": "src/main.rs:12:24"
+              "raw": "src/main.rs:13:24"
             }
           ]
         }
@@ -385,7 +377,7 @@
           "strings": [
             {
               "csi": "\u001b[1m\u001b[94m",
-              "raw": "12"
+              "raw": "13"
             },
             {
               "csi": "",
@@ -472,7 +464,7 @@
             },
             {
               "csi": "",
-              "raw": "src/main.rs:73:22"
+              "raw": "src/main.rs:83:22"
             }
           ]
         }
@@ -504,7 +496,7 @@
           "strings": [
             {
               "csi": "\u001b[1m\u001b[94m",
-              "raw": "73"
+              "raw": "83"
             },
             {
               "csi": "",
@@ -635,7 +627,7 @@
           "strings": [
             {
               "csi": "",
-              "raw": "  "
+              "raw": "   "
             },
             {
               "csi": "\u001b[1m\u001b[94m",
@@ -643,7 +635,7 @@
             },
             {
               "csi": "",
-              "raw": "src/main.rs:97:13"
+              "raw": "src/main.rs:107:13"
             }
           ]
         }
@@ -657,7 +649,7 @@
           "strings": [
             {
               "csi": "",
-              "raw": "   "
+              "raw": "    "
             },
             {
               "csi": "\u001b[1m\u001b[94m",
@@ -675,7 +667,7 @@
           "strings": [
             {
               "csi": "\u001b[1m\u001b[94m",
-              "raw": "97"
+              "raw": "107"
             },
             {
               "csi": "",
@@ -701,7 +693,7 @@
           "strings": [
             {
               "csi": "",
-              "raw": "   "
+              "raw": "    "
             },
             {
               "csi": "\u001b[1m\u001b[94m",
@@ -731,7 +723,7 @@
           "strings": [
             {
               "csi": "",
-              "raw": "   "
+              "raw": "    "
             },
             {
               "csi": "\u001b[1m\u001b[94m",
@@ -757,7 +749,7 @@
           "strings": [
             {
               "csi": "",
-              "raw": "   "
+              "raw": "    "
             },
             {
               "csi": "\u001b[1m\u001b[94m",
@@ -783,7 +775,7 @@
           "strings": [
             {
               "csi": "",
-              "raw": "   "
+              "raw": "    "
             },
             {
               "csi": "\u001b[1m\u001b[94m",
@@ -801,7 +793,7 @@
           "strings": [
             {
               "csi": "",
-              "raw": "   "
+              "raw": "    "
             },
             {
               "csi": "\u001b[1m\u001b[94m",
@@ -854,7 +846,7 @@
           "strings": [
             {
               "csi": "",
-              "raw": "  "
+              "raw": "   "
             },
             {
               "csi": "\u001b[1m\u001b[94m",
@@ -862,7 +854,7 @@
             },
             {
               "csi": "",
-              "raw": "src/main.rs:97:13"
+              "raw": "src/main.rs:107:13"
             }
           ]
         }
@@ -876,7 +868,7 @@
           "strings": [
             {
               "csi": "",
-              "raw": "   "
+              "raw": "    "
             },
             {
               "csi": "\u001b[1m\u001b[94m",
@@ -894,7 +886,7 @@
           "strings": [
             {
               "csi": "\u001b[1m\u001b[94m",
-              "raw": "97"
+              "raw": "107"
             },
             {
               "csi": "",
@@ -920,7 +912,7 @@
           "strings": [
             {
               "csi": "",
-              "raw": "   "
+              "raw": "    "
             },
             {
               "csi": "\u001b[1m\u001b[94m",
@@ -989,7 +981,7 @@
             },
             {
               "csi": "",
-              "raw": "src/main.rs:125:9"
+              "raw": "src/main.rs:153:9"
             }
           ]
         }
@@ -1021,7 +1013,7 @@
           "strings": [
             {
               "csi": "\u001b[1m\u001b[94m",
-              "raw": "125"
+              "raw": "153"
             },
             {
               "csi": "",
@@ -1094,7 +1086,7 @@
             },
             {
               "csi": "\u001b[1m",
-              "raw": ": unused variable: `model`"
+              "raw": ": unused variable: `out`"
             }
           ]
         }
@@ -1116,7 +1108,7 @@
             },
             {
               "csi": "",
-              "raw": "src/main.rs:129:9"
+              "raw": "src/main.rs:158:9"
             }
           ]
         }
@@ -1148,7 +1140,7 @@
           "strings": [
             {
               "csi": "\u001b[1m\u001b[94m",
-              "raw": "129"
+              "raw": "158"
             },
             {
               "csi": "",
@@ -1160,7 +1152,7 @@
             },
             {
               "csi": "",
-              "raw": "     let model = Model::init(&data, device)?;"
+              "raw": "     let out = model.forward(\"Quick\");"
             }
           ]
         }
@@ -1186,7 +1178,7 @@
             },
             {
               "csi": "\u001b[1m\u001b[33m",
-              "raw": "^^^^^"
+              "raw": "^^^"
             },
             {
               "csi": "",
@@ -1194,7 +1186,7 @@
             },
             {
               "csi": "\u001b[1m\u001b[33m",
-              "raw": "help: if this is intentional, prefix it with an underscore: `_model`"
+              "raw": "help: if this is intentional, prefix it with an underscore: `_out`"
             }
           ]
         }
@@ -1221,7 +1213,7 @@
             },
             {
               "csi": "\u001b[1m",
-              "raw": ": constant `CONTEXT` is never used"
+              "raw": ": field `decoder` is never read"
             }
           ]
         }
@@ -1243,7 +1235,7 @@
             },
             {
               "csi": "",
-              "raw": "src/main.rs:26:7"
+              "raw": "src/main.rs:40:5"
             }
           ]
         }
@@ -1275,7 +1267,7 @@
           "strings": [
             {
               "csi": "\u001b[1m\u001b[94m",
-              "raw": "26"
+              "raw": "38"
             },
             {
               "csi": "",
@@ -1287,7 +1279,7 @@
             },
             {
               "csi": "",
-              "raw": " const CONTEXT: usize = 5;"
+              "raw": " struct Tokenizer {"
             }
           ]
         }
@@ -1309,7 +1301,93 @@
             },
             {
               "csi": "",
-              "raw": "       "
+              "raw": "        "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "---------"
+            },
+            {
+              "csi": "",
+              "raw": " "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "field in this struct"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "39"
+            },
+            {
+              "csi": "",
+              "raw": " "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "|"
+            },
+            {
+              "csi": "",
+              "raw": "     encoder: HashMap<char, usize>, // <- Enocder"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "40"
+            },
+            {
+              "csi": "",
+              "raw": " "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "|"
+            },
+            {
+              "csi": "",
+              "raw": "     decoder: Vec<char>,            // <- Decoder"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "",
+              "raw": "   "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "|"
+            },
+            {
+              "csi": "",
+              "raw": "     "
             },
             {
               "csi": "\u001b[1m\u001b[33m",
@@ -1384,7 +1462,7 @@
             },
             {
               "csi": "\u001b[1m",
-              "raw": ": constant `EMBEDDING` is never used"
+              "raw": ": method `decode` is never used"
             }
           ]
         }
@@ -1406,7 +1484,7 @@
             },
             {
               "csi": "",
-              "raw": "src/main.rs:27:7"
+              "raw": "src/main.rs:83:8"
             }
           ]
         }
@@ -1438,409 +1516,7 @@
           "strings": [
             {
               "csi": "\u001b[1m\u001b[94m",
-              "raw": "27"
-            },
-            {
-              "csi": "",
-              "raw": " "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "|"
-            },
-            {
-              "csi": "",
-              "raw": " const EMBEDDING: usize = 20;"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "",
-              "raw": "   "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "|"
-            },
-            {
-              "csi": "",
-              "raw": "       "
-            },
-            {
-              "csi": "\u001b[1m\u001b[33m",
-              "raw": "^^^^^^^^^"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": []
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "\u001b[1m\u001b[33m",
-              "raw": "warning"
-            },
-            {
-              "csi": "\u001b[1m",
-              "raw": ": fields `encoder`, `decoder`, and `device` are never read"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "",
-              "raw": "  "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "--> "
-            },
-            {
-              "csi": "",
-              "raw": "src/main.rs:37:5"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "",
-              "raw": "   "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "|"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "36"
-            },
-            {
-              "csi": "",
-              "raw": " "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "|"
-            },
-            {
-              "csi": "",
-              "raw": " struct Tokenizer {"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "",
-              "raw": "   "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "|"
-            },
-            {
-              "csi": "",
-              "raw": "        "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "---------"
-            },
-            {
-              "csi": "",
-              "raw": " "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "fields in this struct"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "37"
-            },
-            {
-              "csi": "",
-              "raw": " "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "|"
-            },
-            {
-              "csi": "",
-              "raw": "     encoder: HashMap<char, usize>, // <- Enocder"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "",
-              "raw": "   "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "|"
-            },
-            {
-              "csi": "",
-              "raw": "     "
-            },
-            {
-              "csi": "\u001b[1m\u001b[33m",
-              "raw": "^^^^^^^"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "38"
-            },
-            {
-              "csi": "",
-              "raw": " "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "|"
-            },
-            {
-              "csi": "",
-              "raw": "     decoder: Vec<char>,            // <- Decoder"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "",
-              "raw": "   "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "|"
-            },
-            {
-              "csi": "",
-              "raw": "     "
-            },
-            {
-              "csi": "\u001b[1m\u001b[33m",
-              "raw": "^^^^^^^"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "39"
-            },
-            {
-              "csi": "",
-              "raw": " "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "|"
-            },
-            {
-              "csi": "",
-              "raw": "     device: Device,"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "",
-              "raw": "   "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "|"
-            },
-            {
-              "csi": "",
-              "raw": "     "
-            },
-            {
-              "csi": "\u001b[1m\u001b[33m",
-              "raw": "^^^^^^"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": []
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "\u001b[1m\u001b[33m",
-              "raw": "warning"
-            },
-            {
-              "csi": "\u001b[1m",
-              "raw": ": methods `encode` and `decode` are never used"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "",
-              "raw": "  "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "--> "
-            },
-            {
-              "csi": "",
-              "raw": "src/main.rs:64:8"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "",
-              "raw": "   "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "|"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "42"
+              "raw": "45"
             },
             {
               "csi": "",
@@ -1886,7 +1562,7 @@
             },
             {
               "csi": "\u001b[1m\u001b[94m",
-              "raw": "methods in this implementation"
+              "raw": "method in this implementation"
             }
           ]
         }
@@ -1914,73 +1590,7 @@
           "strings": [
             {
               "csi": "\u001b[1m\u001b[94m",
-              "raw": "64"
-            },
-            {
-              "csi": "",
-              "raw": " "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "|"
-            },
-            {
-              "csi": "",
-              "raw": "     fn encode(&self, input: &str) -> Result<Tensor> {"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "",
-              "raw": "   "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "|"
-            },
-            {
-              "csi": "",
-              "raw": "        "
-            },
-            {
-              "csi": "\u001b[1m\u001b[33m",
-              "raw": "^^^^^^"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "..."
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "73"
+              "raw": "83"
             },
             {
               "csi": "",
@@ -2045,7 +1655,7 @@
             },
             {
               "csi": "\u001b[1m",
-              "raw": ": fields `model`, `tokenizer`, and `learning_rate` are never read"
+              "raw": ": field `learning_rate` is never read"
             }
           ]
         }
@@ -2067,7 +1677,7 @@
             },
             {
               "csi": "",
-              "raw": "src/main.rs:85:5"
+              "raw": "src/main.rs:98:5"
             }
           ]
         }
@@ -2099,7 +1709,7 @@
           "strings": [
             {
               "csi": "\u001b[1m\u001b[94m",
-              "raw": "81"
+              "raw": "91"
             },
             {
               "csi": "",
@@ -2145,7 +1755,7 @@
             },
             {
               "csi": "\u001b[1m\u001b[94m",
-              "raw": "fields in this struct"
+              "raw": "field in this struct"
             }
           ]
         }
@@ -2173,137 +1783,7 @@
           "strings": [
             {
               "csi": "\u001b[1m\u001b[94m",
-              "raw": "85"
-            },
-            {
-              "csi": "",
-              "raw": " "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "|"
-            },
-            {
-              "csi": "",
-              "raw": "     model: Sequential,"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "",
-              "raw": "   "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "|"
-            },
-            {
-              "csi": "",
-              "raw": "     "
-            },
-            {
-              "csi": "\u001b[1m\u001b[33m",
-              "raw": "^^^^^"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "86"
-            },
-            {
-              "csi": "",
-              "raw": " "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "|"
-            },
-            {
-              "csi": "",
-              "raw": "     //optimizer: AdamW,"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "87"
-            },
-            {
-              "csi": "",
-              "raw": " "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "|"
-            },
-            {
-              "csi": "",
-              "raw": "     tokenizer: Tokenizer,"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "",
-              "raw": "   "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "|"
-            },
-            {
-              "csi": "",
-              "raw": "     "
-            },
-            {
-              "csi": "\u001b[1m\u001b[33m",
-              "raw": "^^^^^^^^^"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "88"
+              "raw": "98"
             },
             {
               "csi": "",
@@ -2367,8 +1847,201 @@
               "raw": "warning"
             },
             {
+              "csi": "\u001b[1m",
+              "raw": ": associated function `train` is never used"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
               "csi": "",
-              "raw": ": `slm` (bin \"slm\") generated 13 warnings (run `cargo fix --bin \"slm\" -p slm` to apply 7 suggestions)"
+              "raw": "   "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "--> "
+            },
+            {
+              "csi": "",
+              "raw": "src/main.rs:132:8"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "",
+              "raw": "    "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "|"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "101"
+            },
+            {
+              "csi": "",
+              "raw": " "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "|"
+            },
+            {
+              "csi": "",
+              "raw": " impl Model {"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "",
+              "raw": "    "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "|"
+            },
+            {
+              "csi": "",
+              "raw": " "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "----------"
+            },
+            {
+              "csi": "",
+              "raw": " "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "associated function in this implementation"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "..."
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "132"
+            },
+            {
+              "csi": "",
+              "raw": " "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "|"
+            },
+            {
+              "csi": "",
+              "raw": "     fn train() {"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "",
+              "raw": "    "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "|"
+            },
+            {
+              "csi": "",
+              "raw": "        "
+            },
+            {
+              "csi": "\u001b[1m\u001b[33m",
+              "raw": "^^^^^"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": []
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "\u001b[1m\u001b[33m",
+              "raw": "warning"
+            },
+            {
+              "csi": "",
+              "raw": ": `slm` (bin \"slm\") generated 12 warnings (run `cargo fix --bin \"slm\" -p slm` to apply 7 suggestions)"
             }
           ]
         }
@@ -2386,7 +2059,7 @@
             },
             {
               "csi": "",
-              "raw": " `dev` profile [unoptimized + debuginfo] target(s) in 0.68s"
+              "raw": " `dev` profile [unoptimized + debuginfo] target(s) in 0.10s"
             }
           ]
         }
@@ -2407,7 +2080,7 @@
           },
           {
             "csi": "\u001b[1m",
-            "raw": ": unused imports: `Embedding`, `Linear`, and `Module`"
+            "raw": ": unused imports: `Embedding` and `Linear`"
           }
         ]
       }
@@ -2427,7 +2100,7 @@
           },
           {
             "csi": "",
-            "raw": "src/main.rs:12:35"
+            "raw": "src/main.rs:13:43"
           }
         ]
       }
@@ -2455,7 +2128,7 @@
         "strings": [
           {
             "csi": "\u001b[1m\u001b[94m",
-            "raw": "12"
+            "raw": "13"
           },
           {
             "csi": "",
@@ -2487,15 +2160,7 @@
           },
           {
             "csi": "",
-            "raw": "                                   "
-          },
-          {
-            "csi": "\u001b[1m\u001b[33m",
-            "raw": "^^^^^^"
-          },
-          {
-            "csi": "",
-            "raw": "  "
+            "raw": "                                           "
           },
           {
             "csi": "\u001b[1m\u001b[33m",
@@ -2592,7 +2257,7 @@
           },
           {
             "csi": "",
-            "raw": "src/main.rs:13:41"
+            "raw": "src/main.rs:14:41"
           }
         ]
       }
@@ -2620,7 +2285,7 @@
         "strings": [
           {
             "csi": "\u001b[1m\u001b[94m",
-            "raw": "13"
+            "raw": "14"
           },
           {
             "csi": "",
@@ -2701,7 +2366,7 @@
           },
           {
             "csi": "",
-            "raw": "src/main.rs:12:24"
+            "raw": "src/main.rs:13:24"
           }
         ]
       }
@@ -2729,7 +2394,7 @@
         "strings": [
           {
             "csi": "\u001b[1m\u001b[94m",
-            "raw": "12"
+            "raw": "13"
           },
           {
             "csi": "",
@@ -2810,7 +2475,7 @@
           },
           {
             "csi": "",
-            "raw": "src/main.rs:73:22"
+            "raw": "src/main.rs:83:22"
           }
         ]
       }
@@ -2838,7 +2503,7 @@
         "strings": [
           {
             "csi": "\u001b[1m\u001b[94m",
-            "raw": "73"
+            "raw": "83"
           },
           {
             "csi": "",
@@ -2959,7 +2624,7 @@
         "strings": [
           {
             "csi": "",
-            "raw": "  "
+            "raw": "   "
           },
           {
             "csi": "\u001b[1m\u001b[94m",
@@ -2967,7 +2632,7 @@
           },
           {
             "csi": "",
-            "raw": "src/main.rs:97:13"
+            "raw": "src/main.rs:107:13"
           }
         ]
       }
@@ -2979,7 +2644,7 @@
         "strings": [
           {
             "csi": "",
-            "raw": "   "
+            "raw": "    "
           },
           {
             "csi": "\u001b[1m\u001b[94m",
@@ -2995,7 +2660,7 @@
         "strings": [
           {
             "csi": "\u001b[1m\u001b[94m",
-            "raw": "97"
+            "raw": "107"
           },
           {
             "csi": "",
@@ -3019,7 +2684,7 @@
         "strings": [
           {
             "csi": "",
-            "raw": "   "
+            "raw": "    "
           },
           {
             "csi": "\u001b[1m\u001b[94m",
@@ -3047,7 +2712,7 @@
         "strings": [
           {
             "csi": "",
-            "raw": "   "
+            "raw": "    "
           },
           {
             "csi": "\u001b[1m\u001b[94m",
@@ -3071,7 +2736,7 @@
         "strings": [
           {
             "csi": "",
-            "raw": "   "
+            "raw": "    "
           },
           {
             "csi": "\u001b[1m\u001b[94m",
@@ -3095,7 +2760,7 @@
         "strings": [
           {
             "csi": "",
-            "raw": "   "
+            "raw": "    "
           },
           {
             "csi": "\u001b[1m\u001b[94m",
@@ -3111,7 +2776,7 @@
         "strings": [
           {
             "csi": "",
-            "raw": "   "
+            "raw": "    "
           },
           {
             "csi": "\u001b[1m\u001b[94m",
@@ -3160,7 +2825,7 @@
         "strings": [
           {
             "csi": "",
-            "raw": "  "
+            "raw": "   "
           },
           {
             "csi": "\u001b[1m\u001b[94m",
@@ -3168,7 +2833,7 @@
           },
           {
             "csi": "",
-            "raw": "src/main.rs:97:13"
+            "raw": "src/main.rs:107:13"
           }
         ]
       }
@@ -3180,7 +2845,7 @@
         "strings": [
           {
             "csi": "",
-            "raw": "   "
+            "raw": "    "
           },
           {
             "csi": "\u001b[1m\u001b[94m",
@@ -3196,7 +2861,7 @@
         "strings": [
           {
             "csi": "\u001b[1m\u001b[94m",
-            "raw": "97"
+            "raw": "107"
           },
           {
             "csi": "",
@@ -3220,7 +2885,7 @@
         "strings": [
           {
             "csi": "",
-            "raw": "   "
+            "raw": "    "
           },
           {
             "csi": "\u001b[1m\u001b[94m",
@@ -3285,7 +2950,7 @@
           },
           {
             "csi": "",
-            "raw": "src/main.rs:125:9"
+            "raw": "src/main.rs:153:9"
           }
         ]
       }
@@ -3313,7 +2978,7 @@
         "strings": [
           {
             "csi": "\u001b[1m\u001b[94m",
-            "raw": "125"
+            "raw": "153"
           },
           {
             "csi": "",
@@ -3382,7 +3047,7 @@
           },
           {
             "csi": "\u001b[1m",
-            "raw": ": unused variable: `model`"
+            "raw": ": unused variable: `out`"
           }
         ]
       }
@@ -3402,7 +3067,7 @@
           },
           {
             "csi": "",
-            "raw": "src/main.rs:129:9"
+            "raw": "src/main.rs:158:9"
           }
         ]
       }
@@ -3430,7 +3095,7 @@
         "strings": [
           {
             "csi": "\u001b[1m\u001b[94m",
-            "raw": "129"
+            "raw": "158"
           },
           {
             "csi": "",
@@ -3442,7 +3107,7 @@
           },
           {
             "csi": "",
-            "raw": "     let model = Model::init(&data, device)?;"
+            "raw": "     let out = model.forward(\"Quick\");"
           }
         ]
       }
@@ -3466,7 +3131,7 @@
           },
           {
             "csi": "\u001b[1m\u001b[33m",
-            "raw": "^^^^^"
+            "raw": "^^^"
           },
           {
             "csi": "",
@@ -3474,7 +3139,7 @@
           },
           {
             "csi": "\u001b[1m\u001b[33m",
-            "raw": "help: if this is intentional, prefix it with an underscore: `_model`"
+            "raw": "help: if this is intentional, prefix it with an underscore: `_out`"
           }
         ]
       }
@@ -3499,7 +3164,7 @@
           },
           {
             "csi": "\u001b[1m",
-            "raw": ": constant `CONTEXT` is never used"
+            "raw": ": field `decoder` is never read"
           }
         ]
       }
@@ -3519,7 +3184,7 @@
           },
           {
             "csi": "",
-            "raw": "src/main.rs:26:7"
+            "raw": "src/main.rs:40:5"
           }
         ]
       }
@@ -3547,7 +3212,7 @@
         "strings": [
           {
             "csi": "\u001b[1m\u001b[94m",
-            "raw": "26"
+            "raw": "38"
           },
           {
             "csi": "",
@@ -3559,7 +3224,7 @@
           },
           {
             "csi": "",
-            "raw": " const CONTEXT: usize = 5;"
+            "raw": " struct Tokenizer {"
           }
         ]
       }
@@ -3579,7 +3244,87 @@
           },
           {
             "csi": "",
-            "raw": "       "
+            "raw": "        "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "---------"
+          },
+          {
+            "csi": "",
+            "raw": " "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "field in this struct"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 9,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "39"
+          },
+          {
+            "csi": "",
+            "raw": " "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          },
+          {
+            "csi": "",
+            "raw": "     encoder: HashMap<char, usize>, // <- Enocder"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 9,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "40"
+          },
+          {
+            "csi": "",
+            "raw": " "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          },
+          {
+            "csi": "",
+            "raw": "     decoder: Vec<char>,            // <- Decoder"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 9,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "",
+            "raw": "   "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          },
+          {
+            "csi": "",
+            "raw": "     "
           },
           {
             "csi": "\u001b[1m\u001b[33m",
@@ -3648,7 +3393,7 @@
           },
           {
             "csi": "\u001b[1m",
-            "raw": ": constant `EMBEDDING` is never used"
+            "raw": ": method `decode` is never used"
           }
         ]
       }
@@ -3668,7 +3413,7 @@
           },
           {
             "csi": "",
-            "raw": "src/main.rs:27:7"
+            "raw": "src/main.rs:83:8"
           }
         ]
       }
@@ -3696,377 +3441,7 @@
         "strings": [
           {
             "csi": "\u001b[1m\u001b[94m",
-            "raw": "27"
-          },
-          {
-            "csi": "",
-            "raw": " "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          },
-          {
-            "csi": "",
-            "raw": " const EMBEDDING: usize = 20;"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 10,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "",
-            "raw": "   "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          },
-          {
-            "csi": "",
-            "raw": "       "
-          },
-          {
-            "csi": "\u001b[1m\u001b[33m",
-            "raw": "^^^^^^^^^"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 10,
-      "line_type": "Normal",
-      "content": {
-        "strings": []
-      }
-    },
-    {
-      "item_idx": 11,
-      "line_type": {
-        "Title": "Warning"
-      },
-      "content": {
-        "strings": [
-          {
-            "csi": "\u001b[1m\u001b[33m",
-            "raw": "warning"
-          },
-          {
-            "csi": "\u001b[1m",
-            "raw": ": fields `encoder`, `decoder`, and `device` are never read"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 11,
-      "line_type": "Location",
-      "content": {
-        "strings": [
-          {
-            "csi": "",
-            "raw": "  "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "--> "
-          },
-          {
-            "csi": "",
-            "raw": "src/main.rs:37:5"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 11,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "",
-            "raw": "   "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 11,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "36"
-          },
-          {
-            "csi": "",
-            "raw": " "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          },
-          {
-            "csi": "",
-            "raw": " struct Tokenizer {"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 11,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "",
-            "raw": "   "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          },
-          {
-            "csi": "",
-            "raw": "        "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "---------"
-          },
-          {
-            "csi": "",
-            "raw": " "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "fields in this struct"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 11,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "37"
-          },
-          {
-            "csi": "",
-            "raw": " "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          },
-          {
-            "csi": "",
-            "raw": "     encoder: HashMap<char, usize>, // <- Enocder"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 11,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "",
-            "raw": "   "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          },
-          {
-            "csi": "",
-            "raw": "     "
-          },
-          {
-            "csi": "\u001b[1m\u001b[33m",
-            "raw": "^^^^^^^"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 11,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "38"
-          },
-          {
-            "csi": "",
-            "raw": " "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          },
-          {
-            "csi": "",
-            "raw": "     decoder: Vec<char>,            // <- Decoder"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 11,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "",
-            "raw": "   "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          },
-          {
-            "csi": "",
-            "raw": "     "
-          },
-          {
-            "csi": "\u001b[1m\u001b[33m",
-            "raw": "^^^^^^^"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 11,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "39"
-          },
-          {
-            "csi": "",
-            "raw": " "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          },
-          {
-            "csi": "",
-            "raw": "     device: Device,"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 11,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "",
-            "raw": "   "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          },
-          {
-            "csi": "",
-            "raw": "     "
-          },
-          {
-            "csi": "\u001b[1m\u001b[33m",
-            "raw": "^^^^^^"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 11,
-      "line_type": "Normal",
-      "content": {
-        "strings": []
-      }
-    },
-    {
-      "item_idx": 12,
-      "line_type": {
-        "Title": "Warning"
-      },
-      "content": {
-        "strings": [
-          {
-            "csi": "\u001b[1m\u001b[33m",
-            "raw": "warning"
-          },
-          {
-            "csi": "\u001b[1m",
-            "raw": ": methods `encode` and `decode` are never used"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 12,
-      "line_type": "Location",
-      "content": {
-        "strings": [
-          {
-            "csi": "",
-            "raw": "  "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "--> "
-          },
-          {
-            "csi": "",
-            "raw": "src/main.rs:64:8"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 12,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "",
-            "raw": "   "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 12,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "42"
+            "raw": "45"
           },
           {
             "csi": "",
@@ -4084,7 +3459,7 @@
       }
     },
     {
-      "item_idx": 12,
+      "item_idx": 10,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -4110,13 +3485,13 @@
           },
           {
             "csi": "\u001b[1m\u001b[94m",
-            "raw": "methods in this implementation"
+            "raw": "method in this implementation"
           }
         ]
       }
     },
     {
-      "item_idx": 12,
+      "item_idx": 10,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -4128,73 +3503,13 @@
       }
     },
     {
-      "item_idx": 12,
+      "item_idx": 10,
       "line_type": "Normal",
       "content": {
         "strings": [
           {
             "csi": "\u001b[1m\u001b[94m",
-            "raw": "64"
-          },
-          {
-            "csi": "",
-            "raw": " "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          },
-          {
-            "csi": "",
-            "raw": "     fn encode(&self, input: &str) -> Result<Tensor> {"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 12,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "",
-            "raw": "   "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          },
-          {
-            "csi": "",
-            "raw": "        "
-          },
-          {
-            "csi": "\u001b[1m\u001b[33m",
-            "raw": "^^^^^^"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 12,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "..."
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 12,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "73"
+            "raw": "83"
           },
           {
             "csi": "",
@@ -4212,7 +3527,7 @@
       }
     },
     {
-      "item_idx": 12,
+      "item_idx": 10,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -4236,14 +3551,14 @@
       }
     },
     {
-      "item_idx": 12,
+      "item_idx": 10,
       "line_type": "Normal",
       "content": {
         "strings": []
       }
     },
     {
-      "item_idx": 13,
+      "item_idx": 11,
       "line_type": {
         "Title": "Warning"
       },
@@ -4255,13 +3570,13 @@
           },
           {
             "csi": "\u001b[1m",
-            "raw": ": fields `model`, `tokenizer`, and `learning_rate` are never read"
+            "raw": ": field `learning_rate` is never read"
           }
         ]
       }
     },
     {
-      "item_idx": 13,
+      "item_idx": 11,
       "line_type": "Location",
       "content": {
         "strings": [
@@ -4275,13 +3590,13 @@
           },
           {
             "csi": "",
-            "raw": "src/main.rs:85:5"
+            "raw": "src/main.rs:98:5"
           }
         ]
       }
     },
     {
-      "item_idx": 13,
+      "item_idx": 11,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -4297,13 +3612,13 @@
       }
     },
     {
-      "item_idx": 13,
+      "item_idx": 11,
       "line_type": "Normal",
       "content": {
         "strings": [
           {
             "csi": "\u001b[1m\u001b[94m",
-            "raw": "81"
+            "raw": "91"
           },
           {
             "csi": "",
@@ -4321,7 +3636,7 @@
       }
     },
     {
-      "item_idx": 13,
+      "item_idx": 11,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -4347,13 +3662,13 @@
           },
           {
             "csi": "\u001b[1m\u001b[94m",
-            "raw": "fields in this struct"
+            "raw": "field in this struct"
           }
         ]
       }
     },
     {
-      "item_idx": 13,
+      "item_idx": 11,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -4365,133 +3680,13 @@
       }
     },
     {
-      "item_idx": 13,
+      "item_idx": 11,
       "line_type": "Normal",
       "content": {
         "strings": [
           {
             "csi": "\u001b[1m\u001b[94m",
-            "raw": "85"
-          },
-          {
-            "csi": "",
-            "raw": " "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          },
-          {
-            "csi": "",
-            "raw": "     model: Sequential,"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 13,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "",
-            "raw": "   "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          },
-          {
-            "csi": "",
-            "raw": "     "
-          },
-          {
-            "csi": "\u001b[1m\u001b[33m",
-            "raw": "^^^^^"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 13,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "86"
-          },
-          {
-            "csi": "",
-            "raw": " "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          },
-          {
-            "csi": "",
-            "raw": "     //optimizer: AdamW,"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 13,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "87"
-          },
-          {
-            "csi": "",
-            "raw": " "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          },
-          {
-            "csi": "",
-            "raw": "     tokenizer: Tokenizer,"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 13,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "",
-            "raw": "   "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          },
-          {
-            "csi": "",
-            "raw": "     "
-          },
-          {
-            "csi": "\u001b[1m\u001b[33m",
-            "raw": "^^^^^^^^^"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 13,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "88"
+            "raw": "98"
           },
           {
             "csi": "",
@@ -4509,7 +3704,7 @@
       }
     },
     {
-      "item_idx": 13,
+      "item_idx": 11,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -4531,14 +3726,191 @@
           }
         ]
       }
+    },
+    {
+      "item_idx": 11,
+      "line_type": "Normal",
+      "content": {
+        "strings": []
+      }
+    },
+    {
+      "item_idx": 12,
+      "line_type": {
+        "Title": "Warning"
+      },
+      "content": {
+        "strings": [
+          {
+            "csi": "\u001b[1m\u001b[33m",
+            "raw": "warning"
+          },
+          {
+            "csi": "\u001b[1m",
+            "raw": ": associated function `train` is never used"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 12,
+      "line_type": "Location",
+      "content": {
+        "strings": [
+          {
+            "csi": "",
+            "raw": "   "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "--> "
+          },
+          {
+            "csi": "",
+            "raw": "src/main.rs:132:8"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 12,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "",
+            "raw": "    "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 12,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "101"
+          },
+          {
+            "csi": "",
+            "raw": " "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          },
+          {
+            "csi": "",
+            "raw": " impl Model {"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 12,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "",
+            "raw": "    "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          },
+          {
+            "csi": "",
+            "raw": " "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "----------"
+          },
+          {
+            "csi": "",
+            "raw": " "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "associated function in this implementation"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 12,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "..."
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 12,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "132"
+          },
+          {
+            "csi": "",
+            "raw": " "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          },
+          {
+            "csi": "",
+            "raw": "     fn train() {"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 12,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "",
+            "raw": "    "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          },
+          {
+            "csi": "",
+            "raw": "        "
+          },
+          {
+            "csi": "\u001b[1m\u001b[33m",
+            "raw": "^^^^^"
+          }
+        ]
+      }
     }
   ],
   "stats": {
-    "warnings": 13,
+    "warnings": 12,
     "errors": 0,
     "test_fails": 0,
-    "location_lines": 13,
-    "normal_lines": 81
+    "location_lines": 12,
+    "normal_lines": 69
   },
   "suggest_backtrace": false,
   "failure_keys": [],
