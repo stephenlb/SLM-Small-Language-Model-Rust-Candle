@@ -133,13 +133,13 @@ impl Model {
         //let mut optimizer = AdamW::new_lr(varmap.all_vars(), learning_rate)?;
     }
 
-    fn forward(&self, data: &str) -> Result<()>{
+    fn forward(&self, data: &str) -> Result<Tensor> {
         let tokens = self.tokenizer.encode(data)?;
         println!("{:?}", tokens);
-        let output = self.model.forward(&tokens)?;
-        println!("{}", output);
+        let logits = self.model.forward(&tokens)?;
+        println!("{}", logits);
 
-        Ok(())
+        Ok(logit)
     }
 }
 //fn tokenize(data: &str) -> 
