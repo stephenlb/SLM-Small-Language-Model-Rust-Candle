@@ -1,4 +1,8 @@
+/// ChatGPT
 /// Generative AI (GenAI)
+/// StepGPT
+/// StepGPT
+/// StepGPT
 /// Generative AI (GenAI)
 /// Generative AI (GenAI)
 /// SLM Small Language Model
@@ -80,10 +84,12 @@ impl Tokenizer {
     }
 
     // TODO when we can test it.
-    fn decode(&self, input: &Tensor) { // -> Result<String> {
-        // TODO argmax or temp
-        //input.flat_map()
-        //Ok(logits)
+    fn decode(&self, input: &Tensor) -> Result<String> {
+        let token_ids: Vec<u32> = input.argmax(1)?.to_vec1::<u32>()?;
+        println!("{:?}", token_ids);
+        let letters: Vec<char> = token_ids.iter().map(|id| self.decoder[*id as usize]).collect();
+        let result: String = letters.iter().collect();
+        Ok(result)
     }
 }
 
@@ -135,11 +141,13 @@ impl Model {
 
     fn forward(&self, data: &str) -> Result<Tensor> {
         let tokens = self.tokenizer.encode(data)?;
-        println!("{:?}", tokens);
         let logits = self.model.forward(&tokens)?;
-        println!("{}", logits);
+        Ok(logits)
+    }
 
-        Ok(logit)
+    fn decode(&self, logits: &Tensor) -> Result<String> {
+        let letters = self.tokenizer.decode(logits)?;
+        Ok(letters)
     }
 }
 //fn tokenize(data: &str) -> 
@@ -153,13 +161,11 @@ fn main() -> Result<()> {
     let vb = VarBuilder::from_varmap(&vm, DType::F32, &device);
     ////let tokenizer: Tokenizer = Tokenizer::new(&data, device);
     //let tokens = tokenizer.encode("Hello Chat!!!  Selvakani")?;
-
     let model = Model::init(&data, device)?;
-    let out = model.forward("Quick");
+    let logits = model.forward("Quick")?;
+    let letters = model.decode(&logits)?;
+    println!("{:?}", letters);
 
-    //let model = Model {
-        
-    //};
     //println!("{tokens}");
     //println!("Create Model");
     //println!("Train Model");

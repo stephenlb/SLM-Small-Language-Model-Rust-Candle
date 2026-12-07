@@ -1,5 +1,5 @@
 {
-  "error_code": 101,
+  "error_code": null,
   "output": {
     "lines": [
       {
@@ -18,239 +18,6 @@
               "raw": " slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)"
             }
           ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "\u001b[1m\u001b[91m",
-              "raw": "error[E0425]"
-            },
-            {
-              "csi": "\u001b[1m",
-              "raw": ": cannot find value `logit` in this scope"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "",
-              "raw": "   "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "--> "
-            },
-            {
-              "csi": "",
-              "raw": "src/main.rs:142:12"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "",
-              "raw": "    "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "|"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "142"
-            },
-            {
-              "csi": "",
-              "raw": " "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "|"
-            },
-            {
-              "csi": "",
-              "raw": "         Ok(logit)"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "",
-              "raw": "    "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "|"
-            },
-            {
-              "csi": "",
-              "raw": "            "
-            },
-            {
-              "csi": "\u001b[1m\u001b[91m",
-              "raw": "^^^^^"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "",
-              "raw": "    "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "|"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "\u001b[1m\u001b[96m",
-              "raw": "help"
-            },
-            {
-              "csi": "",
-              "raw": ": a local variable with a similar name exists"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "",
-              "raw": "    "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "|"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "142"
-            },
-            {
-              "csi": "",
-              "raw": " "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "| "
-            },
-            {
-              "csi": "",
-              "raw": "        Ok(logit"
-            },
-            {
-              "csi": "\u001b[92m",
-              "raw": "s"
-            },
-            {
-              "csi": "",
-              "raw": ")"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "",
-              "raw": "    "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "|"
-            },
-            {
-              "csi": "",
-              "raw": "                 "
-            },
-            {
-              "csi": "\u001b[92m",
-              "raw": "+"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": []
         }
       },
       {
@@ -288,7 +55,7 @@
             },
             {
               "csi": "",
-              "raw": "src/main.rs:13:43"
+              "raw": "src/main.rs:17:43"
             }
           ]
         }
@@ -320,7 +87,7 @@
           "strings": [
             {
               "csi": "\u001b[1m\u001b[94m",
-              "raw": "13"
+              "raw": "17"
             },
             {
               "csi": "",
@@ -459,7 +226,7 @@
             },
             {
               "csi": "",
-              "raw": "src/main.rs:14:41"
+              "raw": "src/main.rs:18:41"
             }
           ]
         }
@@ -491,7 +258,7 @@
           "strings": [
             {
               "csi": "\u001b[1m\u001b[94m",
-              "raw": "14"
+              "raw": "18"
             },
             {
               "csi": "",
@@ -578,7 +345,7 @@
             },
             {
               "csi": "",
-              "raw": "src/main.rs:13:24"
+              "raw": "src/main.rs:17:24"
             }
           ]
         }
@@ -610,7 +377,7 @@
           "strings": [
             {
               "csi": "\u001b[1m\u001b[94m",
-              "raw": "13"
+              "raw": "17"
             },
             {
               "csi": "",
@@ -675,177 +442,6 @@
             },
             {
               "csi": "\u001b[1m",
-              "raw": ": unused variable: `input`"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "",
-              "raw": "  "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "--> "
-            },
-            {
-              "csi": "",
-              "raw": "src/main.rs:83:22"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "",
-              "raw": "   "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "|"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "83"
-            },
-            {
-              "csi": "",
-              "raw": " "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "|"
-            },
-            {
-              "csi": "",
-              "raw": "     fn decode(&self, input: &Tensor) { // -> Result<String> {"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "",
-              "raw": "   "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "|"
-            },
-            {
-              "csi": "",
-              "raw": "                      "
-            },
-            {
-              "csi": "\u001b[1m\u001b[33m",
-              "raw": "^^^^^"
-            },
-            {
-              "csi": "",
-              "raw": " "
-            },
-            {
-              "csi": "\u001b[1m\u001b[33m",
-              "raw": "help: if this is intentional, prefix it with an underscore: `_input`"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "",
-              "raw": "   "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "|"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "",
-              "raw": "   "
-            },
-            {
-              "csi": "\u001b[1m\u001b[94m",
-              "raw": "= "
-            },
-            {
-              "csi": "\u001b[1m",
-              "raw": "note"
-            },
-            {
-              "csi": "",
-              "raw": ": `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default"
-            }
-          ]
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": []
-        }
-      },
-      {
-        "item_idx": 0,
-        "line_type": {
-          "Raw": "StdErr"
-        },
-        "content": {
-          "strings": [
-            {
-              "csi": "\u001b[1m\u001b[33m",
-              "raw": "warning"
-            },
-            {
-              "csi": "\u001b[1m",
               "raw": ": variable does not need to be mutable"
             }
           ]
@@ -868,7 +464,7 @@
             },
             {
               "csi": "",
-              "raw": "src/main.rs:107:13"
+              "raw": "src/main.rs:113:13"
             }
           ]
         }
@@ -900,7 +496,7 @@
           "strings": [
             {
               "csi": "\u001b[1m\u001b[94m",
-              "raw": "107"
+              "raw": "113"
             },
             {
               "csi": "",
@@ -1087,7 +683,7 @@
             },
             {
               "csi": "",
-              "raw": "src/main.rs:107:13"
+              "raw": "src/main.rs:113:13"
             }
           ]
         }
@@ -1119,7 +715,7 @@
           "strings": [
             {
               "csi": "\u001b[1m\u001b[94m",
-              "raw": "107"
+              "raw": "113"
             },
             {
               "csi": "",
@@ -1176,6 +772,50 @@
           "Raw": "StdErr"
         },
         "content": {
+          "strings": [
+            {
+              "csi": "",
+              "raw": "    "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "|"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "",
+              "raw": "    "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "= "
+            },
+            {
+              "csi": "\u001b[1m",
+              "raw": "note"
+            },
+            {
+              "csi": "",
+              "raw": ": `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
           "strings": []
         }
       },
@@ -1214,7 +854,7 @@
             },
             {
               "csi": "",
-              "raw": "src/main.rs:153:9"
+              "raw": "src/main.rs:161:9"
             }
           ]
         }
@@ -1246,7 +886,7 @@
           "strings": [
             {
               "csi": "\u001b[1m\u001b[94m",
-              "raw": "153"
+              "raw": "161"
             },
             {
               "csi": "",
@@ -1319,7 +959,7 @@
             },
             {
               "csi": "\u001b[1m",
-              "raw": ": unused variable: `out`"
+              "raw": ": field `learning_rate` is never read"
             }
           ]
         }
@@ -1341,7 +981,7 @@
             },
             {
               "csi": "",
-              "raw": "src/main.rs:158:9"
+              "raw": "src/main.rs:104:5"
             }
           ]
         }
@@ -1373,7 +1013,7 @@
           "strings": [
             {
               "csi": "\u001b[1m\u001b[94m",
-              "raw": "158"
+              "raw": " 97"
             },
             {
               "csi": "",
@@ -1385,7 +1025,7 @@
             },
             {
               "csi": "",
-              "raw": "     let out = model.forward(\"Quick\");"
+              "raw": " struct Model {"
             }
           ]
         }
@@ -1407,19 +1047,129 @@
             },
             {
               "csi": "",
-              "raw": "         "
+              "raw": "        "
             },
             {
-              "csi": "\u001b[1m\u001b[33m",
-              "raw": "^^^"
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "-----"
             },
             {
               "csi": "",
               "raw": " "
             },
             {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "field in this struct"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "..."
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "104"
+            },
+            {
+              "csi": "",
+              "raw": " "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "|"
+            },
+            {
+              "csi": "",
+              "raw": "     learning_rate: f64,"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "",
+              "raw": "    "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "|"
+            },
+            {
+              "csi": "",
+              "raw": "     "
+            },
+            {
               "csi": "\u001b[1m\u001b[33m",
-              "raw": "help: if this is intentional, prefix it with an underscore: `_out`"
+              "raw": "^^^^^^^^^^^^^"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "",
+              "raw": "    "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "|"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "",
+              "raw": "    "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "= "
+            },
+            {
+              "csi": "\u001b[1m",
+              "raw": "note"
+            },
+            {
+              "csi": "",
+              "raw": ": `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default"
             }
           ]
         }
@@ -1441,10 +1191,189 @@
         "content": {
           "strings": [
             {
+              "csi": "\u001b[1m\u001b[33m",
+              "raw": "warning"
+            },
+            {
               "csi": "\u001b[1m",
-              "raw": "For more information about this error, try `rustc --explain E0425`."
+              "raw": ": associated function `train` is never used"
             }
           ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "",
+              "raw": "   "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "--> "
+            },
+            {
+              "csi": "",
+              "raw": "src/main.rs:138:8"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "",
+              "raw": "    "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "|"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "107"
+            },
+            {
+              "csi": "",
+              "raw": " "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "|"
+            },
+            {
+              "csi": "",
+              "raw": " impl Model {"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "",
+              "raw": "    "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "|"
+            },
+            {
+              "csi": "",
+              "raw": " "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "----------"
+            },
+            {
+              "csi": "",
+              "raw": " "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "associated function in this implementation"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "..."
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "138"
+            },
+            {
+              "csi": "",
+              "raw": " "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "|"
+            },
+            {
+              "csi": "",
+              "raw": "     fn train() {"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "",
+              "raw": "    "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "|"
+            },
+            {
+              "csi": "",
+              "raw": "        "
+            },
+            {
+              "csi": "\u001b[1m\u001b[33m",
+              "raw": "^^^^^"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": []
         }
       },
       {
@@ -1460,7 +1389,7 @@
             },
             {
               "csi": "",
-              "raw": ": `slm` (bin \"slm\") generated 8 warnings"
+              "raw": ": `slm` (bin \"slm\") generated 8 warnings (run `cargo fix --bin \"slm\" -p slm` to apply 5 suggestions)"
             }
           ]
         }
@@ -1473,12 +1402,12 @@
         "content": {
           "strings": [
             {
-              "csi": "\u001b[1m\u001b[91m",
-              "raw": "error"
+              "csi": "\u001b[1m\u001b[92m",
+              "raw": "    Finished"
             },
             {
               "csi": "",
-              "raw": ": could not compile `slm` (bin \"slm\") due to 1 previous error; 8 warnings emitted"
+              "raw": " `dev` profile [unoptimized + debuginfo] target(s) in 0.10s"
             }
           ]
         }
@@ -1488,219 +1417,6 @@
   "lines": [
     {
       "item_idx": 1,
-      "line_type": {
-        "Title": "Error"
-      },
-      "content": {
-        "strings": [
-          {
-            "csi": "\u001b[1m\u001b[91m",
-            "raw": "error[E0425]"
-          },
-          {
-            "csi": "\u001b[1m",
-            "raw": ": cannot find value `logit` in this scope"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 1,
-      "line_type": "Location",
-      "content": {
-        "strings": [
-          {
-            "csi": "",
-            "raw": "   "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "--> "
-          },
-          {
-            "csi": "",
-            "raw": "src/main.rs:142:12"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 1,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "",
-            "raw": "    "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 1,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "142"
-          },
-          {
-            "csi": "",
-            "raw": " "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          },
-          {
-            "csi": "",
-            "raw": "         Ok(logit)"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 1,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "",
-            "raw": "    "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          },
-          {
-            "csi": "",
-            "raw": "            "
-          },
-          {
-            "csi": "\u001b[1m\u001b[91m",
-            "raw": "^^^^^"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 1,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "",
-            "raw": "    "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 1,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "\u001b[1m\u001b[96m",
-            "raw": "help"
-          },
-          {
-            "csi": "",
-            "raw": ": a local variable with a similar name exists"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 1,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "",
-            "raw": "    "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 1,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "142"
-          },
-          {
-            "csi": "",
-            "raw": " "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "| "
-          },
-          {
-            "csi": "",
-            "raw": "        Ok(logit"
-          },
-          {
-            "csi": "\u001b[92m",
-            "raw": "s"
-          },
-          {
-            "csi": "",
-            "raw": ")"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 1,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "",
-            "raw": "    "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          },
-          {
-            "csi": "",
-            "raw": "                 "
-          },
-          {
-            "csi": "\u001b[92m",
-            "raw": "+"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 1,
-      "line_type": "Normal",
-      "content": {
-        "strings": []
-      }
-    },
-    {
-      "item_idx": 2,
       "line_type": {
         "Title": "Warning"
       },
@@ -1718,7 +1434,7 @@
       }
     },
     {
-      "item_idx": 2,
+      "item_idx": 1,
       "line_type": "Location",
       "content": {
         "strings": [
@@ -1732,13 +1448,13 @@
           },
           {
             "csi": "",
-            "raw": "src/main.rs:13:43"
+            "raw": "src/main.rs:17:43"
           }
         ]
       }
     },
     {
-      "item_idx": 2,
+      "item_idx": 1,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -1754,13 +1470,13 @@
       }
     },
     {
-      "item_idx": 2,
+      "item_idx": 1,
       "line_type": "Normal",
       "content": {
         "strings": [
           {
             "csi": "\u001b[1m\u001b[94m",
-            "raw": "13"
+            "raw": "17"
           },
           {
             "csi": "",
@@ -1778,7 +1494,7 @@
       }
     },
     {
-      "item_idx": 2,
+      "item_idx": 1,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -1810,7 +1526,7 @@
       }
     },
     {
-      "item_idx": 2,
+      "item_idx": 1,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -1826,7 +1542,7 @@
       }
     },
     {
-      "item_idx": 2,
+      "item_idx": 1,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -1850,14 +1566,14 @@
       }
     },
     {
-      "item_idx": 2,
+      "item_idx": 1,
       "line_type": "Normal",
       "content": {
         "strings": []
       }
     },
     {
-      "item_idx": 3,
+      "item_idx": 2,
       "line_type": {
         "Title": "Warning"
       },
@@ -1875,7 +1591,7 @@
       }
     },
     {
-      "item_idx": 3,
+      "item_idx": 2,
       "line_type": "Location",
       "content": {
         "strings": [
@@ -1889,13 +1605,13 @@
           },
           {
             "csi": "",
-            "raw": "src/main.rs:14:41"
+            "raw": "src/main.rs:18:41"
           }
         ]
       }
     },
     {
-      "item_idx": 3,
+      "item_idx": 2,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -1911,13 +1627,13 @@
       }
     },
     {
-      "item_idx": 3,
+      "item_idx": 2,
       "line_type": "Normal",
       "content": {
         "strings": [
           {
             "csi": "\u001b[1m\u001b[94m",
-            "raw": "14"
+            "raw": "18"
           },
           {
             "csi": "",
@@ -1935,7 +1651,7 @@
       }
     },
     {
-      "item_idx": 3,
+      "item_idx": 2,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -1959,14 +1675,14 @@
       }
     },
     {
-      "item_idx": 3,
+      "item_idx": 2,
       "line_type": "Normal",
       "content": {
         "strings": []
       }
     },
     {
-      "item_idx": 4,
+      "item_idx": 3,
       "line_type": {
         "Title": "Warning"
       },
@@ -1984,7 +1700,7 @@
       }
     },
     {
-      "item_idx": 4,
+      "item_idx": 3,
       "line_type": "Location",
       "content": {
         "strings": [
@@ -1998,13 +1714,13 @@
           },
           {
             "csi": "",
-            "raw": "src/main.rs:13:24"
+            "raw": "src/main.rs:17:24"
           }
         ]
       }
     },
     {
-      "item_idx": 4,
+      "item_idx": 3,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -2020,13 +1736,13 @@
       }
     },
     {
-      "item_idx": 4,
+      "item_idx": 3,
       "line_type": "Normal",
       "content": {
         "strings": [
           {
             "csi": "\u001b[1m\u001b[94m",
-            "raw": "13"
+            "raw": "17"
           },
           {
             "csi": "",
@@ -2044,7 +1760,7 @@
       }
     },
     {
-      "item_idx": 4,
+      "item_idx": 3,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -2068,6 +1784,207 @@
       }
     },
     {
+      "item_idx": 3,
+      "line_type": "Normal",
+      "content": {
+        "strings": []
+      }
+    },
+    {
+      "item_idx": 4,
+      "line_type": {
+        "Title": "Warning"
+      },
+      "content": {
+        "strings": [
+          {
+            "csi": "\u001b[1m\u001b[33m",
+            "raw": "warning"
+          },
+          {
+            "csi": "\u001b[1m",
+            "raw": ": variable does not need to be mutable"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 4,
+      "line_type": "Location",
+      "content": {
+        "strings": [
+          {
+            "csi": "",
+            "raw": "   "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "--> "
+          },
+          {
+            "csi": "",
+            "raw": "src/main.rs:113:13"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 4,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "",
+            "raw": "    "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 4,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "113"
+          },
+          {
+            "csi": "",
+            "raw": " "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          },
+          {
+            "csi": "",
+            "raw": "         let mut optimizer = AdamW::new_lr(varmap.all_vars(), learning_rate)?;"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 4,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "",
+            "raw": "    "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          },
+          {
+            "csi": "",
+            "raw": "             "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "----"
+          },
+          {
+            "csi": "\u001b[1m\u001b[33m",
+            "raw": "^^^^^^^^^"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 4,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "",
+            "raw": "    "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          },
+          {
+            "csi": "",
+            "raw": "             "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 4,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "",
+            "raw": "    "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          },
+          {
+            "csi": "",
+            "raw": "             "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "help: remove this `mut`"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 4,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "",
+            "raw": "    "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 4,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "",
+            "raw": "    "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "= "
+          },
+          {
+            "csi": "\u001b[1m",
+            "raw": "note"
+          },
+          {
+            "csi": "",
+            "raw": ": `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default"
+          }
+        ]
+      }
+    },
+    {
       "item_idx": 4,
       "line_type": "Normal",
       "content": {
@@ -2087,7 +2004,7 @@
           },
           {
             "csi": "\u001b[1m",
-            "raw": ": unused variable: `input`"
+            "raw": ": unused variable: `optimizer`"
           }
         ]
       }
@@ -2099,7 +2016,7 @@
         "strings": [
           {
             "csi": "",
-            "raw": "  "
+            "raw": "   "
           },
           {
             "csi": "\u001b[1m\u001b[94m",
@@ -2107,7 +2024,7 @@
           },
           {
             "csi": "",
-            "raw": "src/main.rs:83:22"
+            "raw": "src/main.rs:113:13"
           }
         ]
       }
@@ -2119,7 +2036,7 @@
         "strings": [
           {
             "csi": "",
-            "raw": "   "
+            "raw": "    "
           },
           {
             "csi": "\u001b[1m\u001b[94m",
@@ -2135,7 +2052,7 @@
         "strings": [
           {
             "csi": "\u001b[1m\u001b[94m",
-            "raw": "83"
+            "raw": "113"
           },
           {
             "csi": "",
@@ -2147,7 +2064,7 @@
           },
           {
             "csi": "",
-            "raw": "     fn decode(&self, input: &Tensor) { // -> Result<String> {"
+            "raw": "         let mut optimizer = AdamW::new_lr(varmap.all_vars(), learning_rate)?;"
           }
         ]
       }
@@ -2159,7 +2076,7 @@
         "strings": [
           {
             "csi": "",
-            "raw": "   "
+            "raw": "    "
           },
           {
             "csi": "\u001b[1m\u001b[94m",
@@ -2167,11 +2084,11 @@
           },
           {
             "csi": "",
-            "raw": "                      "
+            "raw": "             "
           },
           {
             "csi": "\u001b[1m\u001b[33m",
-            "raw": "^^^^^"
+            "raw": "^^^^^^^^^^^^^"
           },
           {
             "csi": "",
@@ -2179,7 +2096,7 @@
           },
           {
             "csi": "\u001b[1m\u001b[33m",
-            "raw": "help: if this is intentional, prefix it with an underscore: `_input`"
+            "raw": "help: if this is intentional, prefix it with an underscore: `_optimizer`"
           }
         ]
       }
@@ -2191,7 +2108,7 @@
         "strings": [
           {
             "csi": "",
-            "raw": "   "
+            "raw": "    "
           },
           {
             "csi": "\u001b[1m\u001b[94m",
@@ -2207,7 +2124,7 @@
         "strings": [
           {
             "csi": "",
-            "raw": "   "
+            "raw": "    "
           },
           {
             "csi": "\u001b[1m\u001b[94m",
@@ -2244,331 +2161,13 @@
           },
           {
             "csi": "\u001b[1m",
-            "raw": ": variable does not need to be mutable"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 6,
-      "line_type": "Location",
-      "content": {
-        "strings": [
-          {
-            "csi": "",
-            "raw": "   "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "--> "
-          },
-          {
-            "csi": "",
-            "raw": "src/main.rs:107:13"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 6,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "",
-            "raw": "    "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 6,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "107"
-          },
-          {
-            "csi": "",
-            "raw": " "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          },
-          {
-            "csi": "",
-            "raw": "         let mut optimizer = AdamW::new_lr(varmap.all_vars(), learning_rate)?;"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 6,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "",
-            "raw": "    "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          },
-          {
-            "csi": "",
-            "raw": "             "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "----"
-          },
-          {
-            "csi": "\u001b[1m\u001b[33m",
-            "raw": "^^^^^^^^^"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 6,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "",
-            "raw": "    "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          },
-          {
-            "csi": "",
-            "raw": "             "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 6,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "",
-            "raw": "    "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          },
-          {
-            "csi": "",
-            "raw": "             "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "help: remove this `mut`"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 6,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "",
-            "raw": "    "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 6,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "",
-            "raw": "    "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "= "
-          },
-          {
-            "csi": "\u001b[1m",
-            "raw": "note"
-          },
-          {
-            "csi": "",
-            "raw": ": `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 6,
-      "line_type": "Normal",
-      "content": {
-        "strings": []
-      }
-    },
-    {
-      "item_idx": 7,
-      "line_type": {
-        "Title": "Warning"
-      },
-      "content": {
-        "strings": [
-          {
-            "csi": "\u001b[1m\u001b[33m",
-            "raw": "warning"
-          },
-          {
-            "csi": "\u001b[1m",
-            "raw": ": unused variable: `optimizer`"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 7,
-      "line_type": "Location",
-      "content": {
-        "strings": [
-          {
-            "csi": "",
-            "raw": "   "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "--> "
-          },
-          {
-            "csi": "",
-            "raw": "src/main.rs:107:13"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 7,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "",
-            "raw": "    "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 7,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "107"
-          },
-          {
-            "csi": "",
-            "raw": " "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          },
-          {
-            "csi": "",
-            "raw": "         let mut optimizer = AdamW::new_lr(varmap.all_vars(), learning_rate)?;"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 7,
-      "line_type": "Normal",
-      "content": {
-        "strings": [
-          {
-            "csi": "",
-            "raw": "    "
-          },
-          {
-            "csi": "\u001b[1m\u001b[94m",
-            "raw": "|"
-          },
-          {
-            "csi": "",
-            "raw": "             "
-          },
-          {
-            "csi": "\u001b[1m\u001b[33m",
-            "raw": "^^^^^^^^^^^^^"
-          },
-          {
-            "csi": "",
-            "raw": " "
-          },
-          {
-            "csi": "\u001b[1m\u001b[33m",
-            "raw": "help: if this is intentional, prefix it with an underscore: `_optimizer`"
-          }
-        ]
-      }
-    },
-    {
-      "item_idx": 7,
-      "line_type": "Normal",
-      "content": {
-        "strings": []
-      }
-    },
-    {
-      "item_idx": 8,
-      "line_type": {
-        "Title": "Warning"
-      },
-      "content": {
-        "strings": [
-          {
-            "csi": "\u001b[1m\u001b[33m",
-            "raw": "warning"
-          },
-          {
-            "csi": "\u001b[1m",
             "raw": ": unused variable: `vb`"
           }
         ]
       }
     },
     {
-      "item_idx": 8,
+      "item_idx": 6,
       "line_type": "Location",
       "content": {
         "strings": [
@@ -2582,13 +2181,13 @@
           },
           {
             "csi": "",
-            "raw": "src/main.rs:153:9"
+            "raw": "src/main.rs:161:9"
           }
         ]
       }
     },
     {
-      "item_idx": 8,
+      "item_idx": 6,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -2604,13 +2203,13 @@
       }
     },
     {
-      "item_idx": 8,
+      "item_idx": 6,
       "line_type": "Normal",
       "content": {
         "strings": [
           {
             "csi": "\u001b[1m\u001b[94m",
-            "raw": "153"
+            "raw": "161"
           },
           {
             "csi": "",
@@ -2628,7 +2227,7 @@
       }
     },
     {
-      "item_idx": 8,
+      "item_idx": 6,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -2660,14 +2259,14 @@
       }
     },
     {
-      "item_idx": 8,
+      "item_idx": 6,
       "line_type": "Normal",
       "content": {
         "strings": []
       }
     },
     {
-      "item_idx": 9,
+      "item_idx": 7,
       "line_type": {
         "Title": "Warning"
       },
@@ -2679,13 +2278,13 @@
           },
           {
             "csi": "\u001b[1m",
-            "raw": ": unused variable: `out`"
+            "raw": ": field `learning_rate` is never read"
           }
         ]
       }
     },
     {
-      "item_idx": 9,
+      "item_idx": 7,
       "line_type": "Location",
       "content": {
         "strings": [
@@ -2699,13 +2298,13 @@
           },
           {
             "csi": "",
-            "raw": "src/main.rs:158:9"
+            "raw": "src/main.rs:104:5"
           }
         ]
       }
     },
     {
-      "item_idx": 9,
+      "item_idx": 7,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -2721,13 +2320,13 @@
       }
     },
     {
-      "item_idx": 9,
+      "item_idx": 7,
       "line_type": "Normal",
       "content": {
         "strings": [
           {
             "csi": "\u001b[1m\u001b[94m",
-            "raw": "158"
+            "raw": " 97"
           },
           {
             "csi": "",
@@ -2739,13 +2338,13 @@
           },
           {
             "csi": "",
-            "raw": "     let out = model.forward(\"Quick\");"
+            "raw": " struct Model {"
           }
         ]
       }
     },
     {
-      "item_idx": 9,
+      "item_idx": 7,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -2759,38 +2358,296 @@
           },
           {
             "csi": "",
-            "raw": "         "
+            "raw": "        "
           },
           {
-            "csi": "\u001b[1m\u001b[33m",
-            "raw": "^^^"
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "-----"
           },
           {
             "csi": "",
             "raw": " "
           },
           {
-            "csi": "\u001b[1m\u001b[33m",
-            "raw": "help: if this is intentional, prefix it with an underscore: `_out`"
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "field in this struct"
           }
         ]
       }
     },
     {
-      "item_idx": 9,
+      "item_idx": 7,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "..."
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 7,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "104"
+          },
+          {
+            "csi": "",
+            "raw": " "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          },
+          {
+            "csi": "",
+            "raw": "     learning_rate: f64,"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 7,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "",
+            "raw": "    "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          },
+          {
+            "csi": "",
+            "raw": "     "
+          },
+          {
+            "csi": "\u001b[1m\u001b[33m",
+            "raw": "^^^^^^^^^^^^^"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 7,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "",
+            "raw": "    "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 7,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "",
+            "raw": "    "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "= "
+          },
+          {
+            "csi": "\u001b[1m",
+            "raw": "note"
+          },
+          {
+            "csi": "",
+            "raw": ": `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 7,
       "line_type": "Normal",
       "content": {
         "strings": []
       }
     },
     {
-      "item_idx": 9,
+      "item_idx": 8,
+      "line_type": {
+        "Title": "Warning"
+      },
+      "content": {
+        "strings": [
+          {
+            "csi": "\u001b[1m\u001b[33m",
+            "raw": "warning"
+          },
+          {
+            "csi": "\u001b[1m",
+            "raw": ": associated function `train` is never used"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 8,
+      "line_type": "Location",
+      "content": {
+        "strings": [
+          {
+            "csi": "",
+            "raw": "   "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "--> "
+          },
+          {
+            "csi": "",
+            "raw": "src/main.rs:138:8"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 8,
       "line_type": "Normal",
       "content": {
         "strings": [
           {
-            "csi": "\u001b[1m",
-            "raw": "For more information about this error, try `rustc --explain E0425`."
+            "csi": "",
+            "raw": "    "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 8,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "107"
+          },
+          {
+            "csi": "",
+            "raw": " "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          },
+          {
+            "csi": "",
+            "raw": " impl Model {"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 8,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "",
+            "raw": "    "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          },
+          {
+            "csi": "",
+            "raw": " "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "----------"
+          },
+          {
+            "csi": "",
+            "raw": " "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "associated function in this implementation"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 8,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "..."
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 8,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "138"
+          },
+          {
+            "csi": "",
+            "raw": " "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          },
+          {
+            "csi": "",
+            "raw": "     fn train() {"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 8,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "",
+            "raw": "    "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          },
+          {
+            "csi": "",
+            "raw": "        "
+          },
+          {
+            "csi": "\u001b[1m\u001b[33m",
+            "raw": "^^^^^"
           }
         ]
       }
@@ -2798,10 +2655,10 @@
   ],
   "stats": {
     "warnings": 8,
-    "errors": 1,
+    "errors": 0,
     "test_fails": 0,
-    "location_lines": 9,
-    "normal_lines": 50
+    "location_lines": 8,
+    "normal_lines": 47
   },
   "suggest_backtrace": false,
   "failure_keys": [],
