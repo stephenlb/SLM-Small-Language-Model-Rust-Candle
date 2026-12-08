@@ -35,6 +35,7 @@ fn training_data() -> String {
     "functional programming is just so very simple \
     and straightforward, I've just been using it to \
     write music \
+    The quick brown fox jumps over the lazy dog \
     Quick overview of what you are doing".to_string()
 }
 
@@ -75,6 +76,18 @@ impl Tokenizer {
         self.length
     }
 
+    fn encode_batch(&self, input: &str, context: usize) -> Result<(Tensor, Tensor)> {
+        let batches: usize = input.len() - context;
+        let tokens: Vec<u32> = input.chars().map(|c| self.encoder.get(&c).copied().unwrap_or(0) as u32).collect();
+        let length = tokens.len();
+        let features: Vec<u32> = (0..batches).flat_map(|b| tokens[b..b + context].to_vec()).collect();
+        let labels: Vec<u32> = (0..batches).map(|b|tokens[b + context]).collect();
+        //let length = tokens.len();
+        let x = Tensor::from_vec(features, (batches, length), &self.device)?;
+        let y = Tensor::from_vec(labels, (length,), &self.device)?;
+
+        Ok((x, y))
+    }
     fn encode(&self, input: &str) -> Result<Tensor> {
         let tokens: Vec<u32> = input.chars().map(|c| self.encoder.get(&c).copied().unwrap_or(0) as u32).collect();
         let length = tokens.len();
@@ -95,9 +108,6 @@ impl Tokenizer {
 
 // TODO TOMORROW
 struct Model {
-    //embedding: Embedding,
-    //linear1: Linear,
-    //linear2: Linear,
     model: Sequential,
     //optimizer: AdamW,
     tokenizer: Tokenizer,
@@ -112,14 +122,6 @@ impl Model {
         let tokenizer: Tokenizer = Tokenizer::new(data, device);
         let mut optimizer = AdamW::new_lr(varmap.all_vars(), learning_rate)?;
 
-        // embeddign
-        // linaer
-        // activation
-        // linear
-        // activaiont
-        //const CONTEXT: usize = 5;
-        //const EMBEDDING: usize = 20;
-        // linear
         // METAL - MPS - Mac
         let model: Sequential = seq()
             .add(embedding( tokenizer.len(), EMBEDDING, varbuilder.pp("embedding"))?)
@@ -155,14 +157,19 @@ impl Model {
 fn main() -> Result<()> {
     println!("Generate Training Data");
     let data: String = training_data();
+
     println!("Tokenizer Training Data");
     let device = Device::Cpu;
+    ///let delvice = Device::metal_if_availble(0);
     let vm = VarMap::new();
     let vb = VarBuilder::from_varmap(&vm, DType::F32, &device);
     ////let tokenizer: Tokenizer = Tokenizer::new(&data, device);
     //let tokens = tokenizer.encode("Hello Chat!!!  Selvakani")?;
     let model = Model::init(&data, device)?;
-    let logits = model.forward("Quick")?;
+    //let xs: Vec<u32>
+    //x y
+    //p
+    let logits = model.forward("Quic")?;
     let letters = model.decode(&logits)?;
     println!("{:?}", letters);
 
