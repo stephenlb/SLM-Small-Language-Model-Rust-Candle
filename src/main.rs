@@ -79,15 +79,25 @@ impl Tokenizer {
     fn encode_batch(&self, input: &str, context: usize) -> Result<(Tensor, Tensor)> {
         let batches: usize = input.len() - context;
         let tokens: Vec<u32> = input.chars().map(|c| self.encoder.get(&c).copied().unwrap_or(0) as u32).collect();
-        let length = tokens.len();
+
         let features: Vec<u32> = (0..batches).flat_map(|b| tokens[b..b + context].to_vec()).collect();
         let labels: Vec<u32> = (0..batches).map(|b|tokens[b + context]).collect();
-        //let length = tokens.len();
-        let x = Tensor::from_vec(features, (batches, length), &self.device)?;
-        let y = Tensor::from_vec(labels, (length,), &self.device)?;
+
+        println!("batches {:?}", batches);
+        println!("context {:?}", context);
+        println!("{:?}", features.len());
+        println!("{:?}", labels.len());
+
+        //let x = Tensor::from_vec(vec![1], 1, &self.device)?; 
+        //let y = Tensor::from_vec(vec![1], 1, &self.device)?; 
+
+        let length = tokens.len() - context;
+        let x = Tensor::from_vec(features.clone(), (batches, context), &self.device)?;
+        let y = Tensor::from_vec(labels, length, &self.device)?;
 
         Ok((x, y))
     }
+
     fn encode(&self, input: &str) -> Result<Tensor> {
         let tokens: Vec<u32> = input.chars().map(|c| self.encoder.get(&c).copied().unwrap_or(0) as u32).collect();
         let length = tokens.len();
@@ -109,7 +119,7 @@ impl Tokenizer {
 // TODO TOMORROW
 struct Model {
     model: Sequential,
-    //optimizer: AdamW,
+    optimizer: AdamW,
     tokenizer: Tokenizer,
     learning_rate: f64,
 }
@@ -132,13 +142,22 @@ impl Model {
 
         Ok(Self {
             model,
+            optimizer,
             tokenizer,
             learning_rate,
         })
     }
 
-    fn train() {
+    fn train(&self, data: &str) -> Result<()> {
+        let steps = 100;
+        let (features, labels) = self.tokenizer.encode_batch(&data, CONTEXT)?;
+        for step in 0..steps {
+            let output = self.model.forward(&features)?;
+            let error = loss::cross_entropy(&output, &labels)?;
+            //self.optimizer.backwards
+        }
         //let mut optimizer = AdamW::new_lr(varmap.all_vars(), learning_rate)?;
+        Ok(())
     }
 
     fn forward(&self, data: &str) -> Result<Tensor> {
@@ -161,16 +180,18 @@ fn main() -> Result<()> {
     println!("Tokenizer Training Data");
     let device = Device::Cpu;
     ///let delvice = Device::metal_if_availble(0);
-    let vm = VarMap::new();
-    let vb = VarBuilder::from_varmap(&vm, DType::F32, &device);
+    //let vm = VarMap::new();
+    //let vb = VarBuilder::from_varmap(&vm, DType::F32, &device);
     ////let tokenizer: Tokenizer = Tokenizer::new(&data, device);
     //let tokens = tokenizer.encode("Hello Chat!!!  Selvakani")?;
     let model = Model::init(&data, device)?;
-    //let xs: Vec<u32>
-    //x y
-    //p
-    let logits = model.forward("Quic")?;
+    let (features, labels) = model.tokenizer.encode_batch(&data, CONTEXT)?;
+
+    let output = model.model.forward(&features)?;
+    let logits = model.forward("Quck ")?;
     let letters = model.decode(&logits)?;
+    println!("{:?}", letters);
+    let letters = model.decode(&output)?;
     println!("{:?}", letters);
 
     //println!("{tokens}");
