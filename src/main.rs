@@ -14,7 +14,7 @@
 /// 0.001B param model
 
 use candle_core::{Result, DType, Tensor, Device};
-use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+se candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
 use candle_nn::{seq, embedding, linear, loss};
 use candle_nn::{VarBuilder, VarMap};
 use std::collections::HashMap;
@@ -64,7 +64,7 @@ impl Tokenizer {
             //println!("{index}:{letter}");
         }
 
-        Tokenizer {
+        Self {
             encoder,
             decoder,
             device,
@@ -119,18 +119,17 @@ impl Tokenizer {
 // TODO TOMORROW
 struct Model {
     model: Sequential,
-    optimizer: AdamW,
+    //optimizer: AdamW,
+    //varmap: VarMap,
+    //varbuilder: VarBuilder,
     tokenizer: Tokenizer,
     learning_rate: f64,
 }
 
 impl Model {
-    fn init(data: &str, device: Device) -> Result<Self> {
+    fn init(data: &str, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
         let learning_rate: f64 = 0.01;
-        let varmap = VarMap::new();
-        let varbuilder = VarBuilder::from_varmap(&varmap, DType::F32, &device);
         let tokenizer: Tokenizer = Tokenizer::new(data, device);
-        let mut optimizer = AdamW::new_lr(varmap.all_vars(), learning_rate)?;
 
         // METAL - MPS - Mac
         let model: Sequential = seq()
@@ -142,19 +141,22 @@ impl Model {
 
         Ok(Self {
             model,
-            optimizer,
             tokenizer,
             learning_rate,
         })
     }
 
-    fn train(&self, data: &str) -> Result<()> {
-        let steps = 100;
+    fn train(&self, varmap: VarMap, data: &str) -> Result<()> {
+        let steps = 1000;
         let (features, labels) = self.tokenizer.encode_batch(&data, CONTEXT)?;
+        let mut optimizer = AdamW::new_lr(varmap.all_vars(), 0.01)?;
+        //let &mut optimizer = self.optimizer.clone();
         for step in 0..steps {
             let output = self.model.forward(&features)?;
             let error = loss::cross_entropy(&output, &labels)?;
-            //self.optimizer.backwards
+            // TODO optimizer working
+            optimizer.backward_step(&error)?;
+            println!("loss: {}", error);
         }
         //let mut optimizer = AdamW::new_lr(varmap.all_vars(), learning_rate)?;
         Ok(())
@@ -184,7 +186,10 @@ fn main() -> Result<()> {
     //let vb = VarBuilder::from_varmap(&vm, DType::F32, &device);
     ////let tokenizer: Tokenizer = Tokenizer::new(&data, device);
     //let tokens = tokenizer.encode("Hello Chat!!!  Selvakani")?;
-    let model = Model::init(&data, device)?;
+    let varmap = VarMap::new();
+    let varbuilder = VarBuilder::from_varmap(&varmap, DType::F32, &device);
+    //let &mut optimizer = AdamW::new_lr(varmap.all_vars(), 0.01);
+    let model = Model::init(&data, varmap.clone(), varbuilder, device)?;
     let (features, labels) = model.tokenizer.encode_batch(&data, CONTEXT)?;
 
     let output = model.model.forward(&features)?;
@@ -194,9 +199,22 @@ fn main() -> Result<()> {
     let letters = model.decode(&output)?;
     println!("{:?}", letters);
 
+    // Train
+    println!("Train Model");
+    model.train(varmap, &data)?;
+    let logits = model.forward("Quck ")?;
+
+    for step in (0..50) {
+        let logits = model.forward("Quick")?;
+        let letter = model.decode(&output)?;
+        print!("{letter}");
+    }
+
+    // TODO Train model.train()
+    // TODO Test model
+
     //println!("{tokens}");
     //println!("Create Model");
-    //println!("Train Model");
     //println!("Test Model");
     Ok(())
 }
