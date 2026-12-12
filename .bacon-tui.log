@@ -1,14 +1,1963 @@
 [1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
-[1m[91merror[0m[1m: expected one of `!` or `::`, found `candle_nn`[0m
-  [1m[94m--> [0msrc/main.rs:17:4
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
    [1m[94m|[0m
-[1m[94m17[0m [1m[94m|[0m se candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
-   [1m[94m|[0m    [1m[91m^^^^^^^^^[0m [1m[91mexpected one of `!` or `::`[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
    [1m[94m|[0m
-[1m[96mhelp[0m: there is a keyword `use` with a similar name
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:180:5
+    [1m[94m|[0m
+[1m[94m180[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m185[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:128:25
+    [1m[94m|[0m
+[1m[94m128[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:151:13
+    [1m[94m|[0m
+[1m[94m151[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `labels`[0m
+   [1m[94m--> [0msrc/main.rs:189:20
+    [1m[94m|[0m
+[1m[94m189[0m [1m[94m|[0m     let (features, labels) = model.tokenizer.encode_batch(&data, CONTEXT)?;
+    [1m[94m|[0m                    [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_labels`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:201:9
+    [1m[94m|[0m
+[1m[94m201[0m [1m[94m|[0m     for step in 0..50 {
+    [1m[94m|[0m         [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: field `learning_rate` is never read[0m
+   [1m[94m--> [0msrc/main.rs:124:5
+    [1m[94m|[0m
+[1m[94m118[0m [1m[94m|[0m struct Model {
+    [1m[94m|[0m        [1m[94m-----[0m [1m[94mfield in this struct[0m
+[1m[94m...[0m
+[1m[94m124[0m [1m[94m|[0m     learning_rate: f64,
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m: `slm` (bin "slm") generated 7 warnings (run `cargo fix --bin "slm" -p slm` to apply 5 suggestions)
+[1m[92m    Finished[0m `dev` profile [unoptimized + debuginfo] target(s) in 0.28s
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;11m  7 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
    [1m[94m|[0m
-[1m[94m17[0m [1m[94m| [0m[92mu[0mse candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
-   [1m[94m|[0m [92m+[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:180:5
+    [1m[94m|[0m
+[1m[94m180[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m185[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:128:25
+    [1m[94m|[0m
+[1m[94m128[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:151:13
+    [1m[94m|[0m
+[1m[94m151[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `labels`[0m
+   [1m[94m--> [0msrc/main.rs:189:20
+    [1m[94m|[0m
+[1m[94m189[0m [1m[94m|[0m     let (features, labels) = model.tokenizer.encode_batch(&data, CONTEXT)?;
+    [1m[94m|[0m                    [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_labels`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:201:9
+    [1m[94m|[0m
+[1m[94m201[0m [1m[94m|[0m     for step in 0..50 {
+    [1m[94m|[0m         [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: field `learning_rate` is never read[0m
+   [1m[94m--> [0msrc/main.rs:124:5
+    [1m[94m|[0m
+[1m[94m118[0m [1m[94m|[0m struct Model {
+    [1m[94m|[0m        [1m[94m-----[0m [1m[94mfield in this struct[0m
+[1m[94m...[0m
+[1m[94m124[0m [1m[94m|[0m     learning_rate: f64,
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m: `slm` (bin "slm") generated 7 warnings (run `cargo fix --bin "slm" -p slm` to apply 5 suggestions)
+[1m[92m    Finished[0m `dev` profile [unoptimized + debuginfo] target(s) in 0.10s
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;11m  7 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:181:5
+    [1m[94m|[0m
+[1m[94m181[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m186[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:129:25
+    [1m[94m|[0m
+[1m[94m129[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:152:13
+    [1m[94m|[0m
+[1m[94m152[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `labels`[0m
+   [1m[94m--> [0msrc/main.rs:190:20
+    [1m[94m|[0m
+[1m[94m190[0m [1m[94m|[0m     let (features, labels) = model.tokenizer.encode_batch(&data, CONTEXT)?;
+    [1m[94m|[0m                    [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_labels`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:202:9
+    [1m[94m|[0m
+[1m[94m202[0m [1m[94m|[0m     for step in 0..50 {
+    [1m[94m|[0m         [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: field `learning_rate` is never read[0m
+   [1m[94m--> [0msrc/main.rs:125:5
+    [1m[94m|[0m
+[1m[94m119[0m [1m[94m|[0m struct Model {
+    [1m[94m|[0m        [1m[94m-----[0m [1m[94mfield in this struct[0m
+[1m[94m...[0m
+[1m[94m125[0m [1m[94m|[0m     learning_rate: f64,
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m: `slm` (bin "slm") generated 7 warnings (run `cargo fix --bin "slm" -p slm` to apply 5 suggestions)
+[1m[92m    Finished[0m `dev` profile [unoptimized + debuginfo] target(s) in 0.11s
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;11m  7 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `labels`[0m
+   [1m[94m--> [0msrc/main.rs:192:20
+    [1m[94m|[0m
+[1m[94m192[0m [1m[94m|[0m     let (features, labels) = model.tokenizer.encode_batch(&data, CONTEXT)?;
+    [1m[94m|[0m                    [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_labels`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:204:9
+    [1m[94m|[0m
+[1m[94m204[0m [1m[94m|[0m     for step in 0..50 {
+    [1m[94m|[0m         [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: field `learning_rate` is never read[0m
+   [1m[94m--> [0msrc/main.rs:127:5
+    [1m[94m|[0m
+[1m[94m121[0m [1m[94m|[0m struct Model {
+    [1m[94m|[0m        [1m[94m-----[0m [1m[94mfield in this struct[0m
+[1m[94m...[0m
+[1m[94m127[0m [1m[94m|[0m     learning_rate: f64,
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m: `slm` (bin "slm") generated 7 warnings (run `cargo fix --bin "slm" -p slm` to apply 5 suggestions)
+[1m[92m    Finished[0m `dev` profile [unoptimized + debuginfo] target(s) in 0.11s
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;11m  7 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[91merror[E0308][0m[1m: mismatched types[0m
+   [1m[94m--> [0msrc/main.rs:204:30
+    [1m[94m|[0m
+[1m[94m204[0m [1m[94m|[0m     let mut output: String = "";
+    [1m[94m|[0m                     [1m[94m------[0m   [1m[91m^^[0m [1m[91mexpected `String`, found `&str`[0m
+    [1m[94m|[0m                     [1m[94m|[0m
+    [1m[94m|[0m                     [1m[94mexpected due to this[0m
+    [1m[94m|[0m
+[1m[96mhelp[0m: try using a conversion method
+    [1m[94m|[0m
+[1m[94m204[0m [1m[94m| [0m    let mut output: String = ""[92m.to_string()[0m;
+    [1m[94m|[0m                                [92m++++++++++++[0m
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1mFor more information about this error, try `rustc --explain E0308`.[0m
+[1m[33mwarning[0m: `slm` (bin "slm") generated 4 warnings
+[1m[91merror[0m: could not compile `slm` (bin "slm") due to 1 previous error; 4 warnings emitted
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;9m  1 error  [0m[1m[38;5;235m[48;5;11m  4 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: variable does not need to be mutable[0m
+   [1m[94m--> [0msrc/main.rs:204:9
+    [1m[94m|[0m
+[1m[94m204[0m [1m[94m|[0m     let mut output: String = "".to_string();
+    [1m[94m|[0m         [1m[94m----[0m[1m[33m^^^^^^[0m
+    [1m[94m|[0m         [1m[94m|[0m
+    [1m[94m|[0m         [1m[94mhelp: remove this `mut`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `labels`[0m
+   [1m[94m--> [0msrc/main.rs:192:20
+    [1m[94m|[0m
+[1m[94m192[0m [1m[94m|[0m     let (features, labels) = model.tokenizer.encode_batch(&data, CONTEXT)?;
+    [1m[94m|[0m                    [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_labels`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `output`[0m
+   [1m[94m--> [0msrc/main.rs:204:9
+    [1m[94m|[0m
+[1m[94m204[0m [1m[94m|[0m     let mut output: String = "".to_string();
+    [1m[94m|[0m         [1m[33m^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_output`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:205:9
+    [1m[94m|[0m
+[1m[94m205[0m [1m[94m|[0m     for step in 0..50 {
+    [1m[94m|[0m         [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: field `learning_rate` is never read[0m
+   [1m[94m--> [0msrc/main.rs:127:5
+    [1m[94m|[0m
+[1m[94m121[0m [1m[94m|[0m struct Model {
+    [1m[94m|[0m        [1m[94m-----[0m [1m[94mfield in this struct[0m
+[1m[94m...[0m
+[1m[94m127[0m [1m[94m|[0m     learning_rate: f64,
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m: `slm` (bin "slm") generated 9 warnings (run `cargo fix --bin "slm" -p slm` to apply 7 suggestions)
+[1m[92m    Finished[0m `dev` profile [unoptimized + debuginfo] target(s) in 0.10s
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;11m  9 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: variable does not need to be mutable[0m
+   [1m[94m--> [0msrc/main.rs:204:9
+    [1m[94m|[0m
+[1m[94m204[0m [1m[94m|[0m     let mut output: String = "".to_string();
+    [1m[94m|[0m         [1m[94m----[0m[1m[33m^^^^^^[0m
+    [1m[94m|[0m         [1m[94m|[0m
+    [1m[94m|[0m         [1m[94mhelp: remove this `mut`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `labels`[0m
+   [1m[94m--> [0msrc/main.rs:192:20
+    [1m[94m|[0m
+[1m[94m192[0m [1m[94m|[0m     let (features, labels) = model.tokenizer.encode_batch(&data, CONTEXT)?;
+    [1m[94m|[0m                    [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_labels`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `output`[0m
+   [1m[94m--> [0msrc/main.rs:204:9
+    [1m[94m|[0m
+[1m[94m204[0m [1m[94m|[0m     let mut output: String = "".to_string();
+    [1m[94m|[0m         [1m[33m^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_output`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:205:9
+    [1m[94m|[0m
+[1m[94m205[0m [1m[94m|[0m     for step in 0..50 {
+    [1m[94m|[0m         [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: field `learning_rate` is never read[0m
+   [1m[94m--> [0msrc/main.rs:127:5
+    [1m[94m|[0m
+[1m[94m121[0m [1m[94m|[0m struct Model {
+    [1m[94m|[0m        [1m[94m-----[0m [1m[94mfield in this struct[0m
+[1m[94m...[0m
+[1m[94m127[0m [1m[94m|[0m     learning_rate: f64,
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m: `slm` (bin "slm") generated 9 warnings (run `cargo fix --bin "slm" -p slm` to apply 7 suggestions)
+[1m[92m    Finished[0m `dev` profile [unoptimized + debuginfo] target(s) in 0.10s
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;11m  9 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[91merror[E0308][0m[1m: mismatched types[0m
+   [1m[94m--> [0msrc/main.rs:208:21
+    [1m[94m|[0m
+[1m[94m208[0m [1m[94m|[0m         output.push(letter);
+    [1m[94m|[0m                [1m[94m----[0m [1m[91m^^^^^^[0m [1m[91mexpected `char`, found `String`[0m
+    [1m[94m|[0m                [1m[94m|[0m
+    [1m[94m|[0m                [1m[94marguments to this method are incorrect[0m
+    [1m[94m|[0m
+[1m[92mnote[0m: method defined here
+   [1m[94m--> [0m/rustc/65407954098ca3c19f0d46092cb374b5d3e9dc3c/library/alloc/src/string.rs:1425:11
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1mFor more information about this error, try `rustc --explain E0308`.[0m
+[1m[33mwarning[0m: `slm` (bin "slm") generated 4 warnings
+[1m[91merror[0m: could not compile `slm` (bin "slm") due to 1 previous error; 4 warnings emitted
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;9m  1 error  [0m[1m[38;5;235m[48;5;11m  4 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[91merror[E0308][0m[1m: mismatched types[0m
+   [1m[94m--> [0msrc/main.rs:208:21
+    [1m[94m|[0m
+[1m[94m208[0m [1m[94m|[0m         output.push(letter.to_string());
+    [1m[94m|[0m                [1m[94m----[0m [1m[91m^^^^^^^^^^^^^^^^^^[0m [1m[91mexpected `char`, found `String`[0m
+    [1m[94m|[0m                [1m[94m|[0m
+    [1m[94m|[0m                [1m[94marguments to this method are incorrect[0m
+    [1m[94m|[0m
+[1m[92mnote[0m: method defined here
+   [1m[94m--> [0m/rustc/65407954098ca3c19f0d46092cb374b5d3e9dc3c/library/alloc/src/string.rs:1425:11
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1mFor more information about this error, try `rustc --explain E0308`.[0m
+[1m[33mwarning[0m: `slm` (bin "slm") generated 4 warnings
+[1m[91merror[0m: could not compile `slm` (bin "slm") due to 1 previous error; 4 warnings emitted
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;9m  1 error  [0m[1m[38;5;235m[48;5;11m  4 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[91merror[0m[1m: expected `;`, found `10101`[0m
+   [1m[94m--> [0msrc/main.rs:209:14
+    [1m[94m|[0m
+[1m[94m209[0m [1m[94m|[0m        168421
+    [1m[94m|[0m              [1m[91m^[0m [1m[91mhelp: add `;` here[0m
+[1m[94m210[0m [1m[94m|[0m         10101 <-- 21
+    [1m[94m|[0m         [1m[94m-----[0m [1m[94munexpected token[0m
+
+[1m[91merror[0m[1m: unexpected token: `<-`[0m
+   [1m[94m--> [0msrc/main.rs:210:15
+    [1m[94m|[0m
+[1m[94m210[0m [1m[94m|[0m         10101 <-- 21
+    [1m[94m|[0m               [1m[91m^^[0m
+    [1m[94m|[0m
+[1m[96mhelp[0m: if you meant to write a comparison against a negative value, add a space in between `<` and `-`
+    [1m[94m|[0m
+[1m[94m210[0m [1m[94m| [0m        10101 <[92m [0m-- 21
+    [1m[94m|[0m                [92m+[0m
+
+[1m[91merror[0m[1m: expected `;`, found `111`[0m
+   [1m[94m--> [0msrc/main.rs:210:21
+    [1m[94m|[0m
+[1m[94m210[0m [1m[94m|[0m         10101 <-- 21
+    [1m[94m|[0m                     [1m[91m^[0m [1m[91mhelp: add `;` here[0m
+[1m[94m211[0m [1m[94m|[0m           111 <-- 7
+    [1m[94m|[0m           [1m[94m---[0m [1m[94munexpected token[0m
+
+[1m[91merror[0m[1m: unexpected token: `<-`[0m
+   [1m[94m--> [0msrc/main.rs:211:15
+    [1m[94m|[0m
+[1m[94m211[0m [1m[94m|[0m           111 <-- 7
+    [1m[94m|[0m               [1m[91m^^[0m
+    [1m[94m|[0m
+[1m[96mhelp[0m: if you meant to write a comparison against a negative value, add a space in between `<` and `-`
+    [1m[94m|[0m
+[1m[94m211[0m [1m[94m| [0m          111 <[92m [0m-- 7
+    [1m[94m|[0m                [92m+[0m
+
+[1m[91merror[0m[1m: expected `;`, found `print`[0m
+   [1m[94m--> [0msrc/main.rs:211:20
+    [1m[94m|[0m
+[1m[94m211[0m [1m[94m|[0m           111 <-- 7
+    [1m[94m|[0m                    [1m[91m^[0m [1m[91mhelp: add `;` here[0m
+[1m[94m212[0m [1m[94m|[0m         print!("{}", letter);
+    [1m[94m|[0m         [1m[94m-----[0m [1m[94munexpected token[0m
+
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[91merror[E0308][0m[1m: mismatched types[0m
+   [1m[94m--> [0msrc/main.rs:208:21
+    [1m[94m|[0m
+[1m[94m208[0m [1m[94m|[0m         output.push(letter.to_string());
+    [1m[94m|[0m                [1m[94m----[0m [1m[91m^^^^^^^^^^^^^^^^^^[0m [1m[91mexpected `char`, found `String`[0m
+    [1m[94m|[0m                [1m[94m|[0m
+    [1m[94m|[0m                [1m[94marguments to this method are incorrect[0m
+    [1m[94m|[0m
+[1m[92mnote[0m: method defined here
+   [1m[94m--> [0m/rustc/65407954098ca3c19f0d46092cb374b5d3e9dc3c/library/alloc/src/string.rs:1425:11
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1mFor more information about this error, try `rustc --explain E0308`.[0m
+[1m[33mwarning[0m: `slm` (bin "slm") generated 4 warnings
+[1m[91merror[0m: could not compile `slm` (bin "slm") due to 6 previous errors; 4 warnings emitted
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;9m  6 errors  [0m[1m[38;5;235m[48;5;11m  4 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[91merror[E0308][0m[1m: mismatched types[0m
+   [1m[94m--> [0msrc/main.rs:208:21
+    [1m[94m|[0m
+[1m[94m208[0m [1m[94m|[0m         output.push(letter.to_string());
+    [1m[94m|[0m                [1m[94m----[0m [1m[91m^^^^^^^^^^^^^^^^^^[0m [1m[91mexpected `char`, found `String`[0m
+    [1m[94m|[0m                [1m[94m|[0m
+    [1m[94m|[0m                [1m[94marguments to this method are incorrect[0m
+    [1m[94m|[0m
+[1m[92mnote[0m: method defined here
+   [1m[94m--> [0m/rustc/65407954098ca3c19f0d46092cb374b5d3e9dc3c/library/alloc/src/string.rs:1425:11
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1mFor more information about this error, try `rustc --explain E0308`.[0m
+[1m[33mwarning[0m: `slm` (bin "slm") generated 4 warnings
+[1m[91merror[0m: could not compile `slm` (bin "slm") due to 1 previous error; 4 warnings emitted
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;9m  1 error  [0m[1m[38;5;235m[48;5;11m  4 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[91merror[E0308][0m[1m: mismatched types[0m
+   [1m[94m--> [0msrc/main.rs:208:21
+    [1m[94m|[0m
+[1m[94m208[0m [1m[94m|[0m         output.push(letter);
+    [1m[94m|[0m                [1m[94m----[0m [1m[91m^^^^^^[0m [1m[91mexpected `char`, found `String`[0m
+    [1m[94m|[0m                [1m[94m|[0m
+    [1m[94m|[0m                [1m[94marguments to this method are incorrect[0m
+    [1m[94m|[0m
+[1m[92mnote[0m: method defined here
+   [1m[94m--> [0m/rustc/65407954098ca3c19f0d46092cb374b5d3e9dc3c/library/alloc/src/string.rs:1425:11
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1mFor more information about this error, try `rustc --explain E0308`.[0m
+[1m[33mwarning[0m: `slm` (bin "slm") generated 4 warnings
+[1m[91merror[0m: could not compile `slm` (bin "slm") due to 1 previous error; 4 warnings emitted
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;9m  1 error  [0m[1m[38;5;235m[48;5;11m  4 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[91merror[E0277][0m[1m: the type `str` cannot be indexed by `{integer}`[0m
+   [1m[94m--> [0msrc/main.rs:208:28
+    [1m[94m|[0m
+[1m[94m208[0m [1m[94m|[0m         output.push(letter[0]);
+    [1m[94m|[0m                            [1m[91m^[0m [1m[91mstring indices are ranges of `usize`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: the trait `SliceIndex<str>` is not implemented for `{integer}`
+    [1m[94m= [0m[1mnote[0m: you can use `.chars().nth()` or `.bytes().nth()`
+            for more information, see chapter 8 in The Book: <https://doc.rust-lang.org/book/ch08-02-strings.html#indexing-into-strings>
+[1m[96mhelp[0m: `usize` implements trait `SliceIndex<T>`
+   [1m[94m--> [0m/rustc/65407954098ca3c19f0d46092cb374b5d3e9dc3c/library/core/src/slice/index.rs:174:0
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `SliceIndex<[T]>`
+   [1m[94m--> [0m/rustc/65407954098ca3c19f0d46092cb374b5d3e9dc3c/library/core/src/bstr/traits.rs:197:0
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `SliceIndex<ByteStr>`
+    [1m[94m= [0m[1mnote[0m: required for `std::string::String` to implement `Index<{integer}>`
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1mFor more information about this error, try `rustc --explain E0277`.[0m
+[1m[33mwarning[0m: `slm` (bin "slm") generated 4 warnings
+[1m[91merror[0m: could not compile `slm` (bin "slm") due to 1 previous error; 4 warnings emitted
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;9m  1 error  [0m[1m[38;5;235m[48;5;11m  4 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[91merror[E0308][0m[1m: mismatched types[0m
+   [1m[94m--> [0msrc/main.rs:208:21
+    [1m[94m|[0m
+[1m[94m208[0m [1m[94m|[0m         output.push(letter.chars().next());
+    [1m[94m|[0m                [1m[94m----[0m [1m[91m^^^^^^^^^^^^^^^^^^^^^[0m [1m[91mexpected `char`, found `Option<char>`[0m
+    [1m[94m|[0m                [1m[94m|[0m
+    [1m[94m|[0m                [1m[94marguments to this method are incorrect[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: expected type `[1m[35mchar[0m`
+               found enum `[1m[35mOption<char>[0m`
+[1m[92mnote[0m: method defined here
+   [1m[94m--> [0m/rustc/65407954098ca3c19f0d46092cb374b5d3e9dc3c/library/alloc/src/string.rs:1425:11
+[1m[96mhelp[0m: consider using `Option::expect` to unwrap the `Option<char>` value, panicking if the value is an `Option::None`
+    [1m[94m|[0m
+[1m[94m208[0m [1m[94m| [0m        output.push(letter.chars().next()[92m.expect("REASON")[0m);
+    [1m[94m|[0m                                          [92m+++++++++++++++++[0m
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1mFor more information about this error, try `rustc --explain E0308`.[0m
+[1m[33mwarning[0m: `slm` (bin "slm") generated 4 warnings
+[1m[91merror[0m: could not compile `slm` (bin "slm") due to 1 previous error; 4 warnings emitted
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;9m  1 error  [0m[1m[38;5;235m[48;5;11m  4 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: variable does not need to be mutable[0m
+   [1m[94m--> [0msrc/main.rs:204:9
+    [1m[94m|[0m
+[1m[94m204[0m [1m[94m|[0m     let mut output: String = "".to_string();
+    [1m[94m|[0m         [1m[94m----[0m[1m[33m^^^^^^[0m
+    [1m[94m|[0m         [1m[94m|[0m
+    [1m[94m|[0m         [1m[94mhelp: remove this `mut`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `labels`[0m
+   [1m[94m--> [0msrc/main.rs:192:20
+    [1m[94m|[0m
+[1m[94m192[0m [1m[94m|[0m     let (features, labels) = model.tokenizer.encode_batch(&data, CONTEXT)?;
+    [1m[94m|[0m                    [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_labels`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `output`[0m
+   [1m[94m--> [0msrc/main.rs:204:9
+    [1m[94m|[0m
+[1m[94m204[0m [1m[94m|[0m     let mut output: String = "".to_string();
+    [1m[94m|[0m         [1m[33m^^^^^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_output`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:205:9
+    [1m[94m|[0m
+[1m[94m205[0m [1m[94m|[0m     for step in 0..50 {
+    [1m[94m|[0m         [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: field `learning_rate` is never read[0m
+   [1m[94m--> [0msrc/main.rs:127:5
+    [1m[94m|[0m
+[1m[94m121[0m [1m[94m|[0m struct Model {
+    [1m[94m|[0m        [1m[94m-----[0m [1m[94mfield in this struct[0m
+[1m[94m...[0m
+[1m[94m127[0m [1m[94m|[0m     learning_rate: f64,
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m: `slm` (bin "slm") generated 9 warnings (run `cargo fix --bin "slm" -p slm` to apply 7 suggestions)
+[1m[92m    Finished[0m `dev` profile [unoptimized + debuginfo] target(s) in 0.11s
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;11m  9 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[91merror[E0308][0m[1m: mismatched types[0m
+   [1m[94m--> [0msrc/main.rs:208:21
+    [1m[94m|[0m
+[1m[94m208[0m [1m[94m|[0m         output.push(letter.chars().next());
+    [1m[94m|[0m                [1m[94m----[0m [1m[91m^^^^^^^^^^^^^^^^^^^^^[0m [1m[91mexpected `char`, found `Option<char>`[0m
+    [1m[94m|[0m                [1m[94m|[0m
+    [1m[94m|[0m                [1m[94marguments to this method are incorrect[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: expected type `[1m[35mchar[0m`
+               found enum `[1m[35mOption<char>[0m`
+[1m[92mnote[0m: method defined here
+   [1m[94m--> [0m/rustc/65407954098ca3c19f0d46092cb374b5d3e9dc3c/library/alloc/src/string.rs:1425:11
+[1m[96mhelp[0m: consider using `Option::expect` to unwrap the `Option<char>` value, panicking if the value is an `Option::None`
+    [1m[94m|[0m
+[1m[94m208[0m [1m[94m| [0m        output.push(letter.chars().next()[92m.expect("REASON")[0m);
+    [1m[94m|[0m                                          [92m+++++++++++++++++[0m
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1mFor more information about this error, try `rustc --explain E0308`.[0m
+[1m[33mwarning[0m: `slm` (bin "slm") generated 4 warnings
+[1m[91merror[0m: could not compile `slm` (bin "slm") due to 1 previous error; 4 warnings emitted
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;9m  1 error  [0m[1m[38;5;235m[48;5;11m  4 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[91merror[E0425][0m[1m: cannot find value `letter` in this scope[0m
+   [1m[94m--> [0msrc/main.rs:208:28
+    [1m[94m|[0m
+[1m[94m208[0m [1m[94m|[0m         let letter: char = letter.chars().next();
+    [1m[94m|[0m                            [1m[91m^^^^^^[0m
+    [1m[94m|[0m
+[1m[96mhelp[0m: a local variable with a similar name exists
+    [1m[94m|[0m
+[1m[94m208[0m [1m[94m| [0m        let letter: char = letter[92ms[0m.chars().next();
+    [1m[94m|[0m                                  [92m+[0m
+
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1mFor more information about this error, try `rustc --explain E0425`.[0m
+[1m[33mwarning[0m: `slm` (bin "slm") generated 4 warnings
+[1m[91merror[0m: could not compile `slm` (bin "slm") due to 1 previous error; 4 warnings emitted
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;9m  1 error  [0m[1m[38;5;235m[48;5;11m  4 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[91merror[E0425][0m[1m: cannot find value `letter` in this scope[0m
+   [1m[94m--> [0msrc/main.rs:208:28
+    [1m[94m|[0m
+[1m[94m208[0m [1m[94m|[0m         let letter: char = letter.chars().next();
+    [1m[94m|[0m                            [1m[91m^^^^^^[0m
+    [1m[94m|[0m
+[1m[96mhelp[0m: a local variable with a similar name exists
+    [1m[94m|[0m
+[1m[94m208[0m [1m[94m| [0m        let letter: char = letter[92ms[0m.chars().next();
+    [1m[94m|[0m                                  [92m+[0m
+
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1mFor more information about this error, try `rustc --explain E0425`.[0m
+[1m[33mwarning[0m: `slm` (bin "slm") generated 4 warnings
+[1m[91merror[0m: could not compile `slm` (bin "slm") due to 1 previous error; 4 warnings emitted
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;9m  1 error  [0m[1m[38;5;235m[48;5;11m  4 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[91merror[E0425][0m[1m: cannot find value `letter` in this scope[0m
+   [1m[94m--> [0msrc/main.rs:208:28
+    [1m[94m|[0m
+[1m[94m208[0m [1m[94m|[0m         let letter: char = letter.chars().next();
+    [1m[94m|[0m                            [1m[91m^^^^^^[0m
+    [1m[94m|[0m
+[1m[96mhelp[0m: a local variable with a similar name exists
+    [1m[94m|[0m
+[1m[94m208[0m [1m[94m| [0m        let letter: char = letter[92ms[0m.chars().next();
+    [1m[94m|[0m                                  [92m+[0m
+
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1mFor more information about this error, try `rustc --explain E0425`.[0m
+[1m[33mwarning[0m: `slm` (bin "slm") generated 4 warnings
+[1m[91merror[0m: could not compile `slm` (bin "slm") due to 1 previous error; 4 warnings emitted
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;9m  1 error  [0m[1m[38;5;235m[48;5;11m  4 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[91merror[E0308][0m[1m: mismatched types[0m
+   [1m[94m--> [0msrc/main.rs:208:28
+    [1m[94m|[0m
+[1m[94m208[0m [1m[94m|[0m         let letter: char = letters.chars().next();
+    [1m[94m|[0m                     [1m[94m----[0m   [1m[91m^^^^^^^^^^^^^^^^^^^^^^[0m [1m[91mexpected `char`, found `Option<char>`[0m
+    [1m[94m|[0m                     [1m[94m|[0m
+    [1m[94m|[0m                     [1m[94mexpected due to this[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: expected type `[1m[35mchar[0m`
+               found enum `[1m[35mOption<char>[0m`
+[1m[96mhelp[0m: consider using `Option::expect` to unwrap the `Option<char>` value, panicking if the value is an `Option::None`
+    [1m[94m|[0m
+[1m[94m208[0m [1m[94m| [0m        let letter: char = letters.chars().next()[92m.expect("REASON")[0m;
+    [1m[94m|[0m                                                  [92m+++++++++++++++++[0m
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1mFor more information about this error, try `rustc --explain E0308`.[0m
+[1m[33mwarning[0m: `slm` (bin "slm") generated 4 warnings
+[1m[91merror[0m: could not compile `slm` (bin "slm") due to 1 previous error; 4 warnings emitted
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;9m  1 error  [0m[1m[38;5;235m[48;5;11m  4 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[91merror[E0308][0m[1m: mismatched types[0m
+   [1m[94m--> [0msrc/main.rs:208:28
+    [1m[94m|[0m
+[1m[94m208[0m [1m[94m|[0m         let letter: char = letters.chars().next();
+    [1m[94m|[0m                     [1m[94m----[0m   [1m[91m^^^^^^^^^^^^^^^^^^^^^^[0m [1m[91mexpected `char`, found `Option<char>`[0m
+    [1m[94m|[0m                     [1m[94m|[0m
+    [1m[94m|[0m                     [1m[94mexpected due to this[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: expected type `[1m[35mchar[0m`
+               found enum `[1m[35mOption<char>[0m`
+[1m[96mhelp[0m: consider using `Option::expect` to unwrap the `Option<char>` value, panicking if the value is an `Option::None`
+    [1m[94m|[0m
+[1m[94m208[0m [1m[94m| [0m        let letter: char = letters.chars().next()[92m.expect("REASON")[0m;
+    [1m[94m|[0m                                                  [92m+++++++++++++++++[0m
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1mFor more information about this error, try `rustc --explain E0308`.[0m
+[1m[33mwarning[0m: `slm` (bin "slm") generated 4 warnings
+[1m[91merror[0m: could not compile `slm` (bin "slm") due to 1 previous error; 4 warnings emitted
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;9m  1 error  [0m[1m[38;5;235m[48;5;11m  4 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[91merror[E0277][0m[1m: the `?` operator can only be used on `Result`s, not `Option`s, in a function that returns `Result`[0m
+   [1m[94m--> [0msrc/main.rs:208:50
+    [1m[94m|[0m
+[1m[94m177[0m [1m[94m|[0m fn main() -> Result<()> {
+    [1m[94m|[0m [1m[94m-----------------------[0m [1m[94mthis function returns a `Result`[0m
+[1m[94m...[0m
+[1m[94m208[0m [1m[94m|[0m         let letter: char = letters.chars().next()?;
+    [1m[94m|[0m                                                  [1m[91m^[0m [1m[91muse `.ok_or(...)?` to provide an error compatible with `Result<(), candle_core::Error>`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1mFor more information about this error, try `rustc --explain E0277`.[0m
+[1m[33mwarning[0m: `slm` (bin "slm") generated 4 warnings
+[1m[91merror[0m: could not compile `slm` (bin "slm") due to 1 previous error; 4 warnings emitted
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;9m  1 error  [0m[1m[38;5;235m[48;5;11m  4 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `labels`[0m
+   [1m[94m--> [0msrc/main.rs:192:20
+    [1m[94m|[0m
+[1m[94m192[0m [1m[94m|[0m     let (features, labels) = model.tokenizer.encode_batch(&data, CONTEXT)?;
+    [1m[94m|[0m                    [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_labels`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:205:9
+    [1m[94m|[0m
+[1m[94m205[0m [1m[94m|[0m     for step in 0..50 {
+    [1m[94m|[0m         [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: field `learning_rate` is never read[0m
+   [1m[94m--> [0msrc/main.rs:127:5
+    [1m[94m|[0m
+[1m[94m121[0m [1m[94m|[0m struct Model {
+    [1m[94m|[0m        [1m[94m-----[0m [1m[94mfield in this struct[0m
+[1m[94m...[0m
+[1m[94m127[0m [1m[94m|[0m     learning_rate: f64,
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m: `slm` (bin "slm") generated 7 warnings (run `cargo fix --bin "slm" -p slm` to apply 5 suggestions)
+[1m[92m    Finished[0m `dev` profile [unoptimized + debuginfo] target(s) in 0.11s
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;11m  7 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `labels`[0m
+   [1m[94m--> [0msrc/main.rs:192:20
+    [1m[94m|[0m
+[1m[94m192[0m [1m[94m|[0m     let (features, labels) = model.tokenizer.encode_batch(&data, CONTEXT)?;
+    [1m[94m|[0m                    [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_labels`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:205:9
+    [1m[94m|[0m
+[1m[94m205[0m [1m[94m|[0m     for step in 0..50 {
+    [1m[94m|[0m         [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: field `learning_rate` is never read[0m
+   [1m[94m--> [0msrc/main.rs:127:5
+    [1m[94m|[0m
+[1m[94m121[0m [1m[94m|[0m struct Model {
+    [1m[94m|[0m        [1m[94m-----[0m [1m[94mfield in this struct[0m
+[1m[94m...[0m
+[1m[94m127[0m [1m[94m|[0m     learning_rate: f64,
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m: `slm` (bin "slm") generated 7 warnings (run `cargo fix --bin "slm" -p slm` to apply 5 suggestions)
+[1m[92m    Finished[0m `dev` profile [unoptimized + debuginfo] target(s) in 0.10s
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;11m  7 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[91merror[E0277][0m[1m: the `?` operator can only be applied to values that implement `Try`[0m
+   [1m[94m--> [0msrc/main.rs:209:9
+    [1m[94m|[0m
+[1m[94m209[0m [1m[94m|[0m         output.push(letter)?;
+    [1m[94m|[0m         [1m[91m^^^^^^^^^^^^^^^^^^^^[0m [1m[91mthe `?` operator cannot be applied to type `()`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: the nightly-only, unstable trait `Try` is not implemented for `()`
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1mFor more information about this error, try `rustc --explain E0277`.[0m
+[1m[33mwarning[0m: `slm` (bin "slm") generated 4 warnings
+[1m[91merror[0m: could not compile `slm` (bin "slm") due to 1 previous error; 4 warnings emitted
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;9m  1 error  [0m[1m[38;5;235m[48;5;11m  4 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `labels`[0m
+   [1m[94m--> [0msrc/main.rs:192:20
+    [1m[94m|[0m
+[1m[94m192[0m [1m[94m|[0m     let (features, labels) = model.tokenizer.encode_batch(&data, CONTEXT)?;
+    [1m[94m|[0m                    [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_labels`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:205:9
+    [1m[94m|[0m
+[1m[94m205[0m [1m[94m|[0m     for step in 0..50 {
+    [1m[94m|[0m         [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: field `learning_rate` is never read[0m
+   [1m[94m--> [0msrc/main.rs:127:5
+    [1m[94m|[0m
+[1m[94m121[0m [1m[94m|[0m struct Model {
+    [1m[94m|[0m        [1m[94m-----[0m [1m[94mfield in this struct[0m
+[1m[94m...[0m
+[1m[94m127[0m [1m[94m|[0m     learning_rate: f64,
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m: `slm` (bin "slm") generated 7 warnings (run `cargo fix --bin "slm" -p slm` to apply 5 suggestions)
+[1m[92m    Finished[0m `dev` profile [unoptimized + debuginfo] target(s) in 0.10s
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;11m  7 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `labels`[0m
+   [1m[94m--> [0msrc/main.rs:192:20
+    [1m[94m|[0m
+[1m[94m192[0m [1m[94m|[0m     let (features, labels) = model.tokenizer.encode_batch(&data, CONTEXT)?;
+    [1m[94m|[0m                    [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_labels`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:205:9
+    [1m[94m|[0m
+[1m[94m205[0m [1m[94m|[0m     for step in 0..50 {
+    [1m[94m|[0m         [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: field `learning_rate` is never read[0m
+   [1m[94m--> [0msrc/main.rs:127:5
+    [1m[94m|[0m
+[1m[94m121[0m [1m[94m|[0m struct Model {
+    [1m[94m|[0m        [1m[94m-----[0m [1m[94mfield in this struct[0m
+[1m[94m...[0m
+[1m[94m127[0m [1m[94m|[0m     learning_rate: f64,
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m: `slm` (bin "slm") generated 7 warnings (run `cargo fix --bin "slm" -p slm` to apply 5 suggestions)
+[1m[92m    Finished[0m `dev` profile [unoptimized + debuginfo] target(s) in 0.11s
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;11m  7 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[91merror[E0308][0m[1m: mismatched types[0m
+   [1m[94m--> [0msrc/main.rs:206:36
+    [1m[94m|[0m
+[1m[94m206[0m [1m[94m|[0m         let logits = model.forward(output)?;
+    [1m[94m|[0m                            [1m[94m-------[0m [1m[91m^^^^^^[0m [1m[91mexpected `&str`, found `String`[0m
+    [1m[94m|[0m                            [1m[94m|[0m
+    [1m[94m|[0m                            [1m[94marguments to this method are incorrect[0m
+    [1m[94m|[0m
+[1m[92mnote[0m: method defined here
+   [1m[94m--> [0msrc/main.rs:165:8
+    [1m[94m|[0m
+[1m[94m165[0m [1m[94m|[0m     fn forward(&self, data: &str) -> Result<Tensor> {
+    [1m[94m|[0m        [1m[92m^^^^^^^[0m        [1m[94m----------[0m
+[1m[96mhelp[0m: consider borrowing here
+    [1m[94m|[0m
+[1m[94m206[0m [1m[94m| [0m        let logits = model.forward([92m&[0moutput)?;
+    [1m[94m|[0m                                    [92m+[0m
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1mFor more information about this error, try `rustc --explain E0308`.[0m
+[1m[33mwarning[0m: `slm` (bin "slm") generated 4 warnings
+[1m[91merror[0m: could not compile `slm` (bin "slm") due to 1 previous error; 4 warnings emitted
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;9m  1 error  [0m[1m[38;5;235m[48;5;11m  4 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[91merror[0m[1m: mismatched closing delimiter: `)`[0m
+   [1m[94m--> [0msrc/main.rs:206:43
+    [1m[94m|[0m
+[1m[94m206[0m [1m[94m|[0m         let logits = model.forward(&output[0..5)?;
+    [1m[94m|[0m                                   [1m[94m-[0m       [1m[91m^[0m    [1m[91m^[0m [1m[91mmismatched closing delimiter[0m
+    [1m[94m|[0m                                   [1m[94m|[0m       [1m[91m|[0m
+    [1m[94m|[0m                                   [1m[94m|[0m       [1m[91munclosed delimiter[0m
+    [1m[94m|[0m                                   [1m[94mclosing delimiter possibly meant for this[0m
 
 [1m[91merror[0m: could not compile `slm` (bin "slm") due to 1 previous error
 [1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;9m  1 error  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `labels`[0m
+   [1m[94m--> [0msrc/main.rs:192:20
+    [1m[94m|[0m
+[1m[94m192[0m [1m[94m|[0m     let (features, labels) = model.tokenizer.encode_batch(&data, CONTEXT)?;
+    [1m[94m|[0m                    [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_labels`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:205:9
+    [1m[94m|[0m
+[1m[94m205[0m [1m[94m|[0m     for step in 0..50 {
+    [1m[94m|[0m         [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: field `learning_rate` is never read[0m
+   [1m[94m--> [0msrc/main.rs:127:5
+    [1m[94m|[0m
+[1m[94m121[0m [1m[94m|[0m struct Model {
+    [1m[94m|[0m        [1m[94m-----[0m [1m[94mfield in this struct[0m
+[1m[94m...[0m
+[1m[94m127[0m [1m[94m|[0m     learning_rate: f64,
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m: `slm` (bin "slm") generated 7 warnings (run `cargo fix --bin "slm" -p slm` to apply 5 suggestions)
+[1m[92m    Finished[0m `dev` profile [unoptimized + debuginfo] target(s) in 0.10s
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;11m  7 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `labels`[0m
+   [1m[94m--> [0msrc/main.rs:192:20
+    [1m[94m|[0m
+[1m[94m192[0m [1m[94m|[0m     let (features, labels) = model.tokenizer.encode_batch(&data, CONTEXT)?;
+    [1m[94m|[0m                    [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_labels`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:205:9
+    [1m[94m|[0m
+[1m[94m205[0m [1m[94m|[0m     for step in 0..50 {
+    [1m[94m|[0m         [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: field `learning_rate` is never read[0m
+   [1m[94m--> [0msrc/main.rs:127:5
+    [1m[94m|[0m
+[1m[94m121[0m [1m[94m|[0m struct Model {
+    [1m[94m|[0m        [1m[94m-----[0m [1m[94mfield in this struct[0m
+[1m[94m...[0m
+[1m[94m127[0m [1m[94m|[0m     learning_rate: f64,
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m: `slm` (bin "slm") generated 7 warnings (run `cargo fix --bin "slm" -p slm` to apply 5 suggestions)
+[1m[92m    Finished[0m `dev` profile [unoptimized + debuginfo] target(s) in 0.10s
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;11m  7 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `labels`[0m
+   [1m[94m--> [0msrc/main.rs:192:20
+    [1m[94m|[0m
+[1m[94m192[0m [1m[94m|[0m     let (features, labels) = model.tokenizer.encode_batch(&data, CONTEXT)?;
+    [1m[94m|[0m                    [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_labels`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:205:9
+    [1m[94m|[0m
+[1m[94m205[0m [1m[94m|[0m     for step in 0..50 {
+    [1m[94m|[0m         [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: field `learning_rate` is never read[0m
+   [1m[94m--> [0msrc/main.rs:127:5
+    [1m[94m|[0m
+[1m[94m121[0m [1m[94m|[0m struct Model {
+    [1m[94m|[0m        [1m[94m-----[0m [1m[94mfield in this struct[0m
+[1m[94m...[0m
+[1m[94m127[0m [1m[94m|[0m     learning_rate: f64,
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m: `slm` (bin "slm") generated 7 warnings (run `cargo fix --bin "slm" -p slm` to apply 5 suggestions)
+[1m[92m    Finished[0m `dev` profile [unoptimized + debuginfo] target(s) in 0.11s
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;11m  7 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `labels`[0m
+   [1m[94m--> [0msrc/main.rs:192:20
+    [1m[94m|[0m
+[1m[94m192[0m [1m[94m|[0m     let (features, labels) = model.tokenizer.encode_batch(&data, CONTEXT)?;
+    [1m[94m|[0m                    [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_labels`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:205:9
+    [1m[94m|[0m
+[1m[94m205[0m [1m[94m|[0m     for step in 0..500 {
+    [1m[94m|[0m         [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: field `learning_rate` is never read[0m
+   [1m[94m--> [0msrc/main.rs:127:5
+    [1m[94m|[0m
+[1m[94m121[0m [1m[94m|[0m struct Model {
+    [1m[94m|[0m        [1m[94m-----[0m [1m[94mfield in this struct[0m
+[1m[94m...[0m
+[1m[94m127[0m [1m[94m|[0m     learning_rate: f64,
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m: `slm` (bin "slm") generated 7 warnings (run `cargo fix --bin "slm" -p slm` to apply 5 suggestions)
+[1m[92m    Finished[0m `dev` profile [unoptimized + debuginfo] target(s) in 0.10s
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;11m  7 warnings  [0m
+[1m[92m    Checking[0m slm v0.1.0 (/Users/stephen/Desktop/iii/re-intro-to-candle-lib/slm)
+[1m[33mwarning[0m[1m: unused imports: `Embedding` and `Linear`[0m
+  [1m[94m--> [0msrc/main.rs:17:43
+   [1m[94m|[0m
+[1m[94m17[0m [1m[94m|[0m use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+   [1m[94m|[0m                                           [1m[33m^^^^^^^^^[0m  [1m[33m^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused doc comment[0m
+   [1m[94m--> [0msrc/main.rs:183:5
+    [1m[94m|[0m
+[1m[94m183[0m [1m[94m|[0m     ///let delvice = Device::metal_if_availble(0);
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1m[94m...[0m
+[1m[94m188[0m [1m[94m|[0m     let varmap = VarMap::new();
+    [1m[94m|[0m     [1m[94m---------------------------[0m [1m[94mrustdoc does not generate documentation for statements[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mhelp[0m: use `//` for a plain comment
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_doc_comments)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `varmap`[0m
+   [1m[94m--> [0msrc/main.rs:131:25
+    [1m[94m|[0m
+[1m[94m131[0m [1m[94m|[0m [1m[94m...[0mstr, varmap: VarMap, varbuilder: VarBuilder, device: Device) -> Result<Self> {
+    [1m[94m|[0m         [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_varmap`[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:154:13
+    [1m[94m|[0m
+[1m[94m154[0m [1m[94m|[0m         for step in 0..steps {
+    [1m[94m|[0m             [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `labels`[0m
+   [1m[94m--> [0msrc/main.rs:192:20
+    [1m[94m|[0m
+[1m[94m192[0m [1m[94m|[0m     let (features, labels) = model.tokenizer.encode_batch(&data, CONTEXT)?;
+    [1m[94m|[0m                    [1m[33m^^^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_labels`[0m
+
+[1m[33mwarning[0m[1m: unused variable: `step`[0m
+   [1m[94m--> [0msrc/main.rs:205:9
+    [1m[94m|[0m
+[1m[94m205[0m [1m[94m|[0m     for step in 0..500 {
+    [1m[94m|[0m         [1m[33m^^^^[0m [1m[33mhelp: if this is intentional, prefix it with an underscore: `_step`[0m
+
+[1m[33mwarning[0m[1m: field `learning_rate` is never read[0m
+   [1m[94m--> [0msrc/main.rs:127:5
+    [1m[94m|[0m
+[1m[94m121[0m [1m[94m|[0m struct Model {
+    [1m[94m|[0m        [1m[94m-----[0m [1m[94mfield in this struct[0m
+[1m[94m...[0m
+[1m[94m127[0m [1m[94m|[0m     learning_rate: f64,
+    [1m[94m|[0m     [1m[33m^^^^^^^^^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+[1m[33mwarning[0m: `slm` (bin "slm") generated 7 warnings (run `cargo fix --bin "slm" -p slm` to apply 5 suggestions)
+[1m[92m    Finished[0m `dev` profile [unoptimized + debuginfo] target(s) in 0.10s
+[1m[38;5;255m[48;5;240m slm [0m[1m[38;5;235m[48;5;204m check [0m[1m[38;5;235m[48;5;11m  7 warnings  [0m

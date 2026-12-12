@@ -14,7 +14,7 @@
 /// 0.001B param model
 
 use candle_core::{Result, DType, Tensor, Device};
-se candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
+use candle_nn::{AdamW, Optimizer, Module, Embedding, Linear, Sequential};
 use candle_nn::{seq, embedding, linear, loss};
 use candle_nn::{VarBuilder, VarMap};
 use std::collections::HashMap;
@@ -35,8 +35,11 @@ fn training_data() -> String {
     "functional programming is just so very simple \
     and straightforward, I've just been using it to \
     write music \
+    Hi! I'm StepGPT, created by Stephen Blum. Ask me anything. \
     The quick brown fox jumps over the lazy dog \
-    Quick overview of what you are doing".to_string()
+    Quick overview of what you are doingi \
+    YLang is a statically typed programming language designed with simplicity and readability in mind. It uses explicit type declarations, C as its primary compilation backend, and supports compilation through GCC and Clang. Its syntax aims to be clean and beginner-friendly while providing low-level capabilities. YLang uses familiar constructs such as let, typed variables, functions, arrays, and control-flow statements. The language prioritizes readability without adopting object-oriented programming as its foundation. \
+    ".to_string()
 }
 
 //"muthuvels" -> [1,3,5,7,3,2,6,7]
@@ -109,14 +112,12 @@ impl Tokenizer {
     // TODO when we can test it.
     fn decode(&self, input: &Tensor) -> Result<String> {
         let token_ids: Vec<u32> = input.argmax(1)?.to_vec1::<u32>()?;
-        println!("{:?}", token_ids);
         let letters: Vec<char> = token_ids.iter().map(|id| self.decoder[*id as usize]).collect();
         let result: String = letters.iter().collect();
         Ok(result)
     }
 }
 
-// TODO TOMORROW
 struct Model {
     model: Sequential,
     //optimizer: AdamW,
@@ -146,8 +147,7 @@ impl Model {
         })
     }
 
-    fn train(&self, varmap: VarMap, data: &str) -> Result<()> {
-        let steps = 1000;
+    fn train(&self, steps: usize, varmap: VarMap, data: &str) -> Result<()> {
         let (features, labels) = self.tokenizer.encode_batch(&data, CONTEXT)?;
         let mut optimizer = AdamW::new_lr(varmap.all_vars(), 0.01)?;
         //let &mut optimizer = self.optimizer.clone();
@@ -169,8 +169,7 @@ impl Model {
     }
 
     fn decode(&self, logits: &Tensor) -> Result<String> {
-        let letters = self.tokenizer.decode(logits)?;
-        Ok(letters)
+        self.tokenizer.decode(logits)
     }
 }
 //fn tokenize(data: &str) -> 
@@ -201,13 +200,15 @@ fn main() -> Result<()> {
 
     // Train
     println!("Train Model");
-    model.train(varmap, &data)?;
-    let logits = model.forward("Quck ")?;
-
-    for step in (0..50) {
-        let logits = model.forward("Quick")?;
-        let letter = model.decode(&output)?;
-        print!("{letter}");
+    model.train(100, varmap, &data)?;
+    let mut output: String = "overv".to_string();
+    for step in 0..500 {
+        let len = output.len();
+        let logits = model.forward(&output[len-5..])?;
+        let letters = model.decode(&logits)?;
+        let letter: char = letters.chars().next().unwrap();
+        output.push(letter);
+        print!("{}", letter);
     }
 
     // TODO Train model.train()
