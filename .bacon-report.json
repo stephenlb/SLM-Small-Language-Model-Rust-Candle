@@ -336,7 +336,7 @@
             },
             {
               "csi": "",
-              "raw": "     let varmap = VarMap::new();"
+              "raw": "     let mut varmap = VarMap::new();"
             }
           ]
         }
@@ -362,7 +362,7 @@
             },
             {
               "csi": "\u001b[1m\u001b[94m",
-              "raw": "---------------------------"
+              "raw": "-------------------------------"
             },
             {
               "csi": "",
@@ -773,7 +773,7 @@
             },
             {
               "csi": "\u001b[1m",
-              "raw": ": unused variable: `labels`"
+              "raw": ": variable does not need to be mutable"
             }
           ]
         }
@@ -795,7 +795,7 @@
             },
             {
               "csi": "",
-              "raw": "src/main.rs:192:20"
+              "raw": "src/main.rs:188:9"
             }
           ]
         }
@@ -827,7 +827,226 @@
           "strings": [
             {
               "csi": "\u001b[1m\u001b[94m",
-              "raw": "192"
+              "raw": "188"
+            },
+            {
+              "csi": "",
+              "raw": " "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "|"
+            },
+            {
+              "csi": "",
+              "raw": "     let mut varmap = VarMap::new();"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "",
+              "raw": "    "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "|"
+            },
+            {
+              "csi": "",
+              "raw": "         "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "----"
+            },
+            {
+              "csi": "\u001b[1m\u001b[33m",
+              "raw": "^^^^^^"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "",
+              "raw": "    "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "|"
+            },
+            {
+              "csi": "",
+              "raw": "         "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "|"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "",
+              "raw": "    "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "|"
+            },
+            {
+              "csi": "",
+              "raw": "         "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "help: remove this `mut`"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "",
+              "raw": "    "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "|"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "",
+              "raw": "    "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "= "
+            },
+            {
+              "csi": "\u001b[1m",
+              "raw": "note"
+            },
+            {
+              "csi": "",
+              "raw": ": `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": []
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "\u001b[1m\u001b[33m",
+              "raw": "warning"
+            },
+            {
+              "csi": "\u001b[1m",
+              "raw": ": unused variable: `labels`"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "",
+              "raw": "   "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "--> "
+            },
+            {
+              "csi": "",
+              "raw": "src/main.rs:193:20"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "",
+              "raw": "    "
+            },
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "|"
+            }
+          ]
+        }
+      },
+      {
+        "item_idx": 0,
+        "line_type": {
+          "Raw": "StdErr"
+        },
+        "content": {
+          "strings": [
+            {
+              "csi": "\u001b[1m\u001b[94m",
+              "raw": "193"
             },
             {
               "csi": "",
@@ -922,7 +1141,7 @@
             },
             {
               "csi": "",
-              "raw": "src/main.rs:205:9"
+              "raw": "src/main.rs:207:9"
             }
           ]
         }
@@ -954,7 +1173,7 @@
           "strings": [
             {
               "csi": "\u001b[1m\u001b[94m",
-              "raw": "205"
+              "raw": "207"
             },
             {
               "csi": "",
@@ -1264,7 +1483,7 @@
             },
             {
               "csi": "",
-              "raw": ": `slm` (bin \"slm\") generated 7 warnings (run `cargo fix --bin \"slm\" -p slm` to apply 5 suggestions)"
+              "raw": ": `slm` (bin \"slm\") generated 8 warnings (run `cargo fix --bin \"slm\" -p slm` to apply 6 suggestions)"
             }
           ]
         }
@@ -1282,7 +1501,7 @@
             },
             {
               "csi": "",
-              "raw": " `dev` profile [unoptimized + debuginfo] target(s) in 0.10s"
+              "raw": " `dev` profile [unoptimized + debuginfo] target(s) in 0.11s"
             }
           ]
         }
@@ -1580,7 +1799,7 @@
           },
           {
             "csi": "",
-            "raw": "     let varmap = VarMap::new();"
+            "raw": "     let mut varmap = VarMap::new();"
           }
         ]
       }
@@ -1604,7 +1823,7 @@
           },
           {
             "csi": "\u001b[1m\u001b[94m",
-            "raw": "---------------------------"
+            "raw": "-------------------------------"
           },
           {
             "csi": "",
@@ -1983,7 +2202,7 @@
           },
           {
             "csi": "\u001b[1m",
-            "raw": ": unused variable: `labels`"
+            "raw": ": variable does not need to be mutable"
           }
         ]
       }
@@ -2003,7 +2222,7 @@
           },
           {
             "csi": "",
-            "raw": "src/main.rs:192:20"
+            "raw": "src/main.rs:188:9"
           }
         ]
       }
@@ -2031,7 +2250,208 @@
         "strings": [
           {
             "csi": "\u001b[1m\u001b[94m",
-            "raw": "192"
+            "raw": "188"
+          },
+          {
+            "csi": "",
+            "raw": " "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          },
+          {
+            "csi": "",
+            "raw": "     let mut varmap = VarMap::new();"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 5,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "",
+            "raw": "    "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          },
+          {
+            "csi": "",
+            "raw": "         "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "----"
+          },
+          {
+            "csi": "\u001b[1m\u001b[33m",
+            "raw": "^^^^^^"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 5,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "",
+            "raw": "    "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          },
+          {
+            "csi": "",
+            "raw": "         "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 5,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "",
+            "raw": "    "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          },
+          {
+            "csi": "",
+            "raw": "         "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "help: remove this `mut`"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 5,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "",
+            "raw": "    "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 5,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "",
+            "raw": "    "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "= "
+          },
+          {
+            "csi": "\u001b[1m",
+            "raw": "note"
+          },
+          {
+            "csi": "",
+            "raw": ": `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 5,
+      "line_type": "Normal",
+      "content": {
+        "strings": []
+      }
+    },
+    {
+      "item_idx": 6,
+      "line_type": {
+        "Title": "Warning"
+      },
+      "content": {
+        "strings": [
+          {
+            "csi": "\u001b[1m\u001b[33m",
+            "raw": "warning"
+          },
+          {
+            "csi": "\u001b[1m",
+            "raw": ": unused variable: `labels`"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 6,
+      "line_type": "Location",
+      "content": {
+        "strings": [
+          {
+            "csi": "",
+            "raw": "   "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "--> "
+          },
+          {
+            "csi": "",
+            "raw": "src/main.rs:193:20"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 6,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "",
+            "raw": "    "
+          },
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "|"
+          }
+        ]
+      }
+    },
+    {
+      "item_idx": 6,
+      "line_type": "Normal",
+      "content": {
+        "strings": [
+          {
+            "csi": "\u001b[1m\u001b[94m",
+            "raw": "193"
           },
           {
             "csi": "",
@@ -2049,7 +2469,7 @@
       }
     },
     {
-      "item_idx": 5,
+      "item_idx": 6,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -2081,14 +2501,14 @@
       }
     },
     {
-      "item_idx": 5,
+      "item_idx": 6,
       "line_type": "Normal",
       "content": {
         "strings": []
       }
     },
     {
-      "item_idx": 6,
+      "item_idx": 7,
       "line_type": {
         "Title": "Warning"
       },
@@ -2106,7 +2526,7 @@
       }
     },
     {
-      "item_idx": 6,
+      "item_idx": 7,
       "line_type": "Location",
       "content": {
         "strings": [
@@ -2120,13 +2540,13 @@
           },
           {
             "csi": "",
-            "raw": "src/main.rs:205:9"
+            "raw": "src/main.rs:207:9"
           }
         ]
       }
     },
     {
-      "item_idx": 6,
+      "item_idx": 7,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -2142,13 +2562,13 @@
       }
     },
     {
-      "item_idx": 6,
+      "item_idx": 7,
       "line_type": "Normal",
       "content": {
         "strings": [
           {
             "csi": "\u001b[1m\u001b[94m",
-            "raw": "205"
+            "raw": "207"
           },
           {
             "csi": "",
@@ -2166,7 +2586,7 @@
       }
     },
     {
-      "item_idx": 6,
+      "item_idx": 7,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -2198,14 +2618,14 @@
       }
     },
     {
-      "item_idx": 6,
+      "item_idx": 7,
       "line_type": "Normal",
       "content": {
         "strings": []
       }
     },
     {
-      "item_idx": 7,
+      "item_idx": 8,
       "line_type": {
         "Title": "Warning"
       },
@@ -2223,7 +2643,7 @@
       }
     },
     {
-      "item_idx": 7,
+      "item_idx": 8,
       "line_type": "Location",
       "content": {
         "strings": [
@@ -2243,7 +2663,7 @@
       }
     },
     {
-      "item_idx": 7,
+      "item_idx": 8,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -2259,7 +2679,7 @@
       }
     },
     {
-      "item_idx": 7,
+      "item_idx": 8,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -2283,7 +2703,7 @@
       }
     },
     {
-      "item_idx": 7,
+      "item_idx": 8,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -2315,7 +2735,7 @@
       }
     },
     {
-      "item_idx": 7,
+      "item_idx": 8,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -2327,7 +2747,7 @@
       }
     },
     {
-      "item_idx": 7,
+      "item_idx": 8,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -2351,7 +2771,7 @@
       }
     },
     {
-      "item_idx": 7,
+      "item_idx": 8,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -2375,7 +2795,7 @@
       }
     },
     {
-      "item_idx": 7,
+      "item_idx": 8,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -2391,7 +2811,7 @@
       }
     },
     {
-      "item_idx": 7,
+      "item_idx": 8,
       "line_type": "Normal",
       "content": {
         "strings": [
@@ -2416,11 +2836,11 @@
     }
   ],
   "stats": {
-    "warnings": 7,
+    "warnings": 8,
     "errors": 0,
     "test_fails": 0,
-    "location_lines": 7,
-    "normal_lines": 42
+    "location_lines": 8,
+    "normal_lines": 50
   },
   "suggest_backtrace": false,
   "failure_keys": [],

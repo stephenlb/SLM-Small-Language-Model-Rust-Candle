@@ -185,7 +185,8 @@ fn main() -> Result<()> {
     //let vb = VarBuilder::from_varmap(&vm, DType::F32, &device);
     ////let tokenizer: Tokenizer = Tokenizer::new(&data, device);
     //let tokens = tokenizer.encode("Hello Chat!!!  Selvakani")?;
-    let varmap = VarMap::new();
+    let mut varmap = VarMap::new();
+    //varmap.load("model.safetensors")?;
     let varbuilder = VarBuilder::from_varmap(&varmap, DType::F32, &device);
     //let &mut optimizer = AdamW::new_lr(varmap.all_vars(), 0.01);
     let model = Model::init(&data, varmap.clone(), varbuilder, device)?;
@@ -200,7 +201,8 @@ fn main() -> Result<()> {
 
     // Train
     println!("Train Model");
-    model.train(100, varmap, &data)?;
+    model.train(100, varmap.clone(), &data)?;
+    varmap.save("model.safetensors")?;
     let mut output: String = "overv".to_string();
     for step in 0..500 {
         let len = output.len();
